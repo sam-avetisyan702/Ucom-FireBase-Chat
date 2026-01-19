@@ -1,10 +1,27 @@
 import "./HomeHeader.css";
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 
-function HomeHeader() {
+function GlobalHeader() {
+  const location = useLocation();
+  const isDarkPage = location.pathname === '/fiveg';
+
+  useEffect(() => {
+    // Body-ի background փոխել
+    if (isDarkPage) {
+      document.body.style.backgroundColor = 'black';
+    } else {
+      document.body.style.backgroundColor = 'white';
+    }
+    
+    return () => {
+      document.body.style.backgroundColor = 'white';
+    };
+  }, [isDarkPage]);
+
   return (
     <>
-      <div className="topHeader">
+      <div className={`topHeader ${isDarkPage ? 'dark' : 'light'}`}>
         <div className="top-part1">
           <div className="part1-textes">
             <p className="textes span1">Անհատներ</p>
@@ -32,14 +49,14 @@ function HomeHeader() {
         </div>
       </div>
 
-      <div className="bottomHeader">
+      <div className={`bottomHeader ${isDarkPage ? 'dark' : 'light'}`}>
         <div className="bottom-part1">
           <div className="logoDiv">
             <img id="logo" src="/logo.svg" alt="logo" />
           </div>
           <div className="bottom-part1-textes">
             <div className="forHome">
-              <Link to='/forhome' className="forHomeTextes">
+              <Link to="/forhome" className="forHomeTextes">
                 Տան համար
               </Link>
               <i className="fa-solid fa-angle-down angleicon"></i>
@@ -51,14 +68,14 @@ function HomeHeader() {
               <i className="fa-solid fa-angle-down angleicon"></i>
             </div>
             <div className="roaming">
-              <a href="#" className="roumingTextes">
+              <Link to="/roaming" className="roumingTextes">
                 Ռոումինգ
-              </a>
+              </Link>
             </div>
             <div className="div5G">
-              <a href="#" className="text5G">
+              <Link to="/fiveg" className="text5G">
                 5G ցանց <span className="smallGreen">Նոր</span>
-              </a>
+              </Link>
             </div>
             <div className="uplay">
               <a href="#" className="text5G">
@@ -83,4 +100,4 @@ function HomeHeader() {
   );
 }
 
-export default HomeHeader;
+export default GlobalHeader;

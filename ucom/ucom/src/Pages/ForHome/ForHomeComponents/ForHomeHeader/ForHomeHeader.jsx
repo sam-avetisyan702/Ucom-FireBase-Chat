@@ -1,5 +1,5 @@
 import "./ForHomeHeader.css";
-import { Link } from 'react-router-dom';
+import { Link } from "react-router-dom";
 
 function ForHomeHeader() {
   return (
@@ -51,14 +51,14 @@ function ForHomeHeader() {
               <i className="fa-solid fa-angle-down angleicon"></i>
             </div>
             <div className="roaming">
-              <a href="#" className="roumingTextes">
+              <Link to="/roaming" className="roumingTextes">
                 Ռոումինգ
-              </a>
+              </Link>
             </div>
             <div className="div5G">
-              <a href="#" className="text5G">
+              <Link to="/fiveg" className="text5G">
                 5G ցանց <span className="smallGreen">Նոր</span>
-              </a>
+              </Link>
             </div>
             <div className="uplay">
               <a href="#" className="text5G">

@@ -254,3 +254,30 @@
   padding-left: 10px;
   padding-right: 10px;
 }
+
+/* Սպիտակ էջերի header */
+.topHeader.light,
+.bottomHeader.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Light mode-ում բոլոր տեքստերը սև */
+.topHeader.light p,
+.topHeader.light i,
+.bottomHeader.light p,
+.bottomHeader.light i,
+.bottomHeader.light a {
+  color: #000000 !important;
+}
+
+/* Սև էջերի header */
+/* Light mode hover */
+.bottomHeader.light > .bottom-part1 > .bottom-part1-textes > div:hover {
+  background-color: #f0f0f0 !important;
+}
+
+/* Dark mode hover */
+.bottomHeader.dark > .bottom-part1 > .bottom-part1-textes > div:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
