@@ -4,7 +4,6 @@ import Home from "./Pages/Home/Home";
 import ForHome from "./Pages/ForHome/ForHome";
 import PhoneConnection from "./Pages/PhoneConnection/PhoneConnection";
 import Roaming from "./Pages/Roaming/Roaming";
-import FiveG from "./Pages/FiveG/FiveG";
 
 function App() {
   return (
@@ -15,7 +14,6 @@ function App() {
           <Route path="/forhome" element={<ForHome />} />
           <Route path="/phoneconnection" element={<PhoneConnection />} />
           <Route path="/roaming" element={<Roaming />} />
-          <Route path="/fiveg" element={<FiveG />} />
         </Routes>
       </BrowserRouter>
     </>

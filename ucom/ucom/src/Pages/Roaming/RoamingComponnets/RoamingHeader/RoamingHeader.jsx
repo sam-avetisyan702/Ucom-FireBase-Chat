@@ -1,5 +1,5 @@
 import "./RoamingHeader.css";
-import { Link } from 'react-router-dom';
+import { Link } from "react-router-dom";
 
 function RoamingHeader() {
   return (
@@ -39,7 +39,7 @@ function RoamingHeader() {
           </div>
           <div className="bottom-part1-textes">
             <div className="forHome">
-              <Link to='/forhome' className="forHomeTextes">
+              <Link to="/forhome" className="forHomeTextes">
                 Տան համար
               </Link>
               <i className="fa-solid fa-angle-down angleicon"></i>
@@ -61,9 +61,9 @@ function RoamingHeader() {
               </Link>
             </div>
             <div className="uplay">
-              <a href="#" className="text5G">
+              <Link to="/uplay" className="text5G">
                 Uplay <span className="smallGreen">Նոր</span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

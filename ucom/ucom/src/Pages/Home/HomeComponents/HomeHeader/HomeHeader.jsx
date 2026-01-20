@@ -4,24 +4,23 @@ import { useEffect } from "react";
 
 function GlobalHeader() {
   const location = useLocation();
-  const isDarkPage = location.pathname === '/fiveg';
+  const isDarkPage = location.pathname === "/fiveg";
 
   useEffect(() => {
-    // Body-ի background փոխել
     if (isDarkPage) {
-      document.body.style.backgroundColor = 'black';
+      document.body.style.backgroundColor = "black";
     } else {
-      document.body.style.backgroundColor = 'white';
+      document.body.style.backgroundColor = "white";
     }
-    
+
     return () => {
-      document.body.style.backgroundColor = 'white';
+      document.body.style.backgroundColor = "white";
     };
   }, [isDarkPage]);
 
   return (
     <>
-      <div className={`topHeader ${isDarkPage ? 'dark' : 'light'}`}>
+      <div className={`topHeader ${isDarkPage ? "dark" : "light"}`}>
         <div className="top-part1">
           <div className="part1-textes">
             <p className="textes span1">Անհատներ</p>
@@ -49,7 +48,7 @@ function GlobalHeader() {
         </div>
       </div>
 
-      <div className={`bottomHeader ${isDarkPage ? 'dark' : 'light'}`}>
+      <div className={`bottomHeader ${isDarkPage ? "dark" : "light"}`}>
         <div className="bottom-part1">
           <div className="logoDiv">
             <img id="logo" src="/logo.svg" alt="logo" />
@@ -78,9 +77,9 @@ function GlobalHeader() {
               </Link>
             </div>
             <div className="uplay">
-              <a href="#" className="text5G">
+              <Link to="/uplay" className="text5G">
                 Uplay <span className="smallGreen">Նոր</span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

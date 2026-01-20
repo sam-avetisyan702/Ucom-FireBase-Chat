@@ -61,9 +61,9 @@ function ForHomeHeader() {
               </Link>
             </div>
             <div className="uplay">
-              <a href="#" className="text5G">
+              <Link to="/uplay" className="text5G">
                 Uplay <span className="smallGreen">Նոր</span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>

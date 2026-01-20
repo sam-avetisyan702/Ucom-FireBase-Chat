@@ -3,25 +3,25 @@
   padding: 0px;
 }
 
-.part1-textes{
+.home-page .part1-textes{
   display: flex;
   gap: 20px;
   font-size: 13px;
   margin: 10px;
 }
 
-.phoneNumber{
+.home-page .phoneNumber{
   display: flex;
   gap: 10px;
 }
 
-.help{
+.home-page .help{
   display: flex;
   gap: 10px;
   color: gray;
 }
 
-.fa-question{
+.home-page .fa-question{
   border: 1px solid gray;
   border-radius: 100%;
   width: 20px;
@@ -30,12 +30,12 @@
   padding-top: 3px;
 }
 
-.entry{
+.home-page .entry{
   color: gray;
   display: flex;
 }
 
-.lang{
+.home-page .lang{
   display: flex;
   color: gray;
   gap: 5px;
@@ -47,70 +47,70 @@
   bottom: 3px;
 }
 
-.lang:hover{
+.home-page .lang:hover{
   background-color: rgb(245, 245, 245);
   padding: 5px;
   border-radius: 10px;
   transition: .3s;
 }
 
-.top-part2{
+.home-page .top-part2{
   display: flex;
   gap: 20px;
   margin-top: 10px;
 }
 
-.topHeader{
+.home-page .topHeader{
   display: flex;
   justify-content: space-between;
   padding: 10px;
 }
 
-.span1{
+.home-page .span1{
   border-bottom: 2px solid #7ce00b;
   height: 25px;
 }
 
-.part2{
+.home-page .part2{
   display: flex;
   gap: 20px;
 }
 
-#logo{
+.home-page #logo{
   width: 82px;
   height: 40px;
   margin-left: 20px;
 }
 
-.forHomeTextes{
+.home-page .forHomeTextes{
   list-style: none;
   text-decoration:none;
   color: black;
   font-size: 13px;
 }
 
-.mobileConnectionTextes{
+.home-page .mobileConnectionTextes{
   list-style: none;
   text-decoration:none;
   color: black;
   font-size: 13px;
 }
 
-.roumingTextes{
+.home-page .roumingTextes{
   list-style: none;
   text-decoration:none;
   color: black;
   font-size: 13px;
 }
 
-.text5G{
+.home-page .text5G{
   list-style: none;
   text-decoration:none;
   color: black;
   font-size: 13px;
 }
 
-.forHome{
+.home-page .forHome{
   display: flex;
   cursor: pointer;
   padding: 5px;
@@ -119,12 +119,12 @@
   border-radius: 5px;
 }
 
-.forHome:hover{
+.home-page .forHome:hover{
   background-color: ghostwhite;
   transition: .3s;
 }
 
-.mobileConnection{
+.home-page .mobileConnection{
   display: flex;
   cursor: pointer;
   padding: 5px;
@@ -133,12 +133,12 @@
   border-radius: 5px;
 }
 
-.mobileConnection:hover{
+.home-page .mobileConnection:hover{
   background-color: ghostwhite;
   transition: .3s;
 }
 
-.roaming{
+.home-page .roaming{
   display: flex;
   cursor: pointer;
   padding: 5px;
@@ -147,12 +147,12 @@
   border-radius: 5px;
 }
 
-.roaming:hover{
+.home-page .roaming:hover{
   background-color: ghostwhite;
   transition: .3s;
 }
 
-.div5G{
+.home-page .div5G{
   display: flex;
   cursor: pointer;
   padding: 5px;
@@ -161,12 +161,12 @@
   border-radius: 5px;
 }
 
-.div5G:hover{
+.home-page .div5G:hover{
   background-color: ghostwhite;
   transition: .3s;
 }
 
-.uplay{
+.home-page .uplay{
   display: flex;
   cursor: pointer;
   padding: 5px;
@@ -175,48 +175,48 @@
   border-radius: 5px;
 }
 
-.uplay:hover{
+.home-page .uplay:hover{
   background-color: ghostwhite;
   transition: .3s;
 }
 
-.angleicon{
+.home-page .angleicon{
   margin-top: 2px;
 }
 
-.smallGreen{
+.home-page .smallGreen{
   font-size: 12px;
   background-color: #7ce00b;
   padding: 3px;
   border-radius: 5px;
 }
 
-.bottom-part1{
+.home-page .bottom-part1{
   display: flex;
 }
 
-.bottom-part1-textes{
+.home-page .bottom-part1-textes{
   display: flex;
   gap: 10px;
   margin-top: 10px;
   margin-left: 40px;
 }
 
-.onlineShopping{
+.home-page .onlineShopping{
   display: flex;
   margin-top: 5px;
 }
 
-.fa-cart-shopping{
+.home-page .fa-cart-shopping{
   margin-top: 5px;
 }
 
-.onlineTextes{
+.home-page .onlineTextes{
   font-size: 13px;
   margin-top: 5px;
 }
 
-.pay{
+.home-page .pay{
   display: flex;
   background-color:rgba(124, 224, 11, .2);
   width: 80px;
@@ -227,57 +227,52 @@
   border: 2px solid rgba(124, 224, 11, .2);
 }
 
-.pay:hover{
+.home-page .pay:hover{
   background-color:rgba(124, 224, 11, .5);
   border: 2px solid #84f305;
   transition: .3s;
 }
 
-.fa-wallet{
+.home-page .fa-wallet{
   margin-top: 5px;
 }
 
-.bottom-part2{
+.home-page .bottom-part2{
   display:flex;
   gap: 20px;
 }
 
-.fa-magnifying-glass{
+.home-page .fa-magnifying-glass{
   margin-top: 10px;
   font-size: 20px;
   color: gray;
 }
 
-.bottomHeader{
+.home-page .bottomHeader{
   display: flex;
   justify-content: space-between;
   padding-left: 10px;
   padding-right: 10px;
 }
 
-/* Սպիտակ էջերի header */
-.topHeader.light,
-.bottomHeader.light {
+.home-page .topHeader.light,
+.home-page .bottomHeader.light {
   background-color: #ffffff;
   color: #000000;
 }
 
-/* Light mode-ում բոլոր տեքստերը սև */
-.topHeader.light p,
-.topHeader.light i,
-.bottomHeader.light p,
-.bottomHeader.light i,
-.bottomHeader.light a {
+.home-page .topHeader.light p,
+.home-page .topHeader.light i,
+.home-page .bottomHeader.light p,
+.home-page .bottomHeader.light i,
+.home-page .bottomHeader.light a {
   color: #000000 !important;
 }
 
-/* Սև էջերի header */
-/* Light mode hover */
-.bottomHeader.light > .bottom-part1 > .bottom-part1-textes > div:hover {
+.home-page .bottomHeader.light > .bottom-part1 > .bottom-part1-textes > div:hover {
   background-color: #f0f0f0 !important;
 }
 
-/* Dark mode hover */
-.bottomHeader.dark > .bottom-part1 > .bottom-part1-textes > div:hover {
+.home-page .bottomHeader.dark > .bottom-part1 > .bottom-part1-textes > div:hover {
   background-color: rgba(255, 255, 255, 0.1) !important;
 }

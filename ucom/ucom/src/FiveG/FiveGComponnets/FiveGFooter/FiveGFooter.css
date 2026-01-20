@@ -1,0 +1,65 @@
+
+footer {
+  display: flex;
+  background-color: #232623;
+  width: 99.2%;
+  padding: 5px;
+}
+
+.footerpart2 {
+  display: flex;
+  margin-top: 50px;
+  margin-left: 10px;
+  color: white;
+}
+
+.footerpart3 {
+  display: flex;
+  margin-top: 50px;
+  color: white;
+}
+
+.footerpart4 {
+  display: flex;
+  margin-top: 50px;
+  margin-left: 10px;
+  color: white;
+}
+
+.setionsTextes {
+  font-size: 10px;
+}
+
+.ucomAppLogo {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.appText {
+  color: white;
+  font-size: 12px;
+}
+
+.qr {
+  width: 64px;
+  height: 64px;
+}
+
+.app {
+  display: flex;
+  gap: 10px;
+}
+
+.ggPlandAppSt {
+  display: flex;
+}
+
+.iconsImgs {
+  margin-left: 100px;
+}
+
+.appsDiv{
+  margin-top: 30px;
+  margin-left: 100px;
+}

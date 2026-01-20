@@ -6,9 +6,11 @@ import HomeFooter from "./HomeComponents/HomeFooter/HomeFooter";
 function Home() {
   return (
     <>
-      <HomeHeader />
-      <HomeMain />
-      <HomeFooter/>
+      <div className="home-page">
+        <HomeHeader />
+        <HomeMain />
+        <HomeFooter />
+      </div>
     </>
   );
 }
