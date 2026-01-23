@@ -1,12 +1,12 @@
 import "./ForHome.css";
-import ForHomeHeader from "./ForHomeComponents/ForHomeHeader/ForHomeHeader";
+import GlobalHeader from "../GlobalHeader/GlobalHeader";
 import ForHomeMain from "./ForHomeComponents/ForHomeMain/ForHomeMain";
 import ForHomeFooter from "./ForHomeComponents/ForHomeFooter/ForHomeFooter";
 
 function ForHome() {
   return (
     <>
-      <ForHomeHeader />
+      <GlobalHeader />
       <ForHomeMain/>
       <ForHomeFooter/>
     </>

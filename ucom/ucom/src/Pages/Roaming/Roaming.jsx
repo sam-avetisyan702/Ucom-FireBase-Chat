@@ -1,12 +1,12 @@
 import "./Roaming.css";
-import RoamingHeader from "./RoamingComponnets/RoamingHeader/RoamingHeader";
+import GlobalHeader from "../GlobalHeader/GlobalHeader";
 import RoamingMain from "./RoamingComponnets/RoamingMain/RoamingMain";
 import RoamingFooter from "./RoamingComponnets/RoamingFooter/RoamingFooter";
 
 function Roaming() {
   return (
     <>
-      <RoamingHeader />
+      <GlobalHeader/>
       <RoamingMain />
       <RoamingFooter/>
     </>

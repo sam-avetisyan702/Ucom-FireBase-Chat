@@ -1,12 +1,12 @@
 import "./PhoneConnection.css";
-import PhoneConnectionHeader from "./PhoneConnectionComponents/PhoneConnectionHeader/PhoneConnectionHeader";
+import GlobalHeader from "../GlobalHeader/GlobalHeader";
 import PhoneConnectionMain from "./PhoneConnectionComponents/PhoneConnectionMain/PhoneConnectionMain";
 import PhoneConnectionFooter from "./PhoneConnectionComponents/PhoneConnectionFooter/PhoneConnectionFooter";
 
 function PhoneConnection() {
   return (
     <>
-      <PhoneConnectionHeader />
+      <GlobalHeader />
       <PhoneConnectionMain/>
       <PhoneConnectionFooter/>
     </>
