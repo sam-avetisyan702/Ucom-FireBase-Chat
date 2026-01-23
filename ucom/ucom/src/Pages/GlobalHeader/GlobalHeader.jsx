@@ -39,7 +39,7 @@ function GlobalHeader() {
             </p>
           </div>
           <div className="flex gap-2.5 items-center">
-            <i className="fa-solid fa-question border border-gray-500 rounded-full w-5 h-5 flex items-center justify-center p-0.5 text-[10px]"></i>
+            <i className="fa-solid fa-question border border-gray-500 rounded-[100%] text-[12px] w-[30px] h-[30px] flex items-center p-[10px] justify-center p-0.5 text-[10px]"></i>
             <p className="m-[15px]">Օգնություն</p>
           </div>
           <div className="flex items-center cursor-pointer m-[15px]">

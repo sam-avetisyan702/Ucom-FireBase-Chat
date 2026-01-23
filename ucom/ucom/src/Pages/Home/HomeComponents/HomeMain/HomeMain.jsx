@@ -698,9 +698,8 @@ function HomeMain() {
               </span>{" "}
               րոպե
             </p>
-          </div>
-          .
-          <div className="flex justify-between p-[10px]">
+          </div> 
+          <div className="flex justify-between p-[10px] mt-[30px]">
             <h1 className="text-[2em] font-bold">12 500֏</h1>
             <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
           </div>
