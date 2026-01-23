@@ -1,5 +1,5 @@
 import "./Home.css";
-import HomeHeader from "./HomeComponents/HomeHeader/HomeHeader";
+import GlobalHeader from "../GlobalHeader/GlobalHeader";
 import HomeMain from "./HomeComponents/HomeMain/HomeMain";
 import HomeFooter from "./HomeComponents/HomeFooter/HomeFooter";
 
@@ -7,7 +7,7 @@ function Home() {
   return (
     <>
       <div className="home-page">
-        <HomeHeader />
+        <GlobalHeader />
         <HomeMain />
         <HomeFooter />
       </div>
