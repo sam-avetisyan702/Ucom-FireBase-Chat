@@ -467,9 +467,9 @@ function HomeMain() {
         ))}
       </div>
 
-      <div className="flex mt-[50px]">
+      <div className="flex mt-[280px] ml-[20px]">
         <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
-          <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-white">
+          <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
             Level Up+ 3000
           </h2>
           <div className="flex gap-[10px] m-[10px] text-[20px]">
@@ -515,7 +515,7 @@ function HomeMain() {
               <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
             </div>
             <div className="flex justify-center">
-              <button className="w-[300px] h-[60px] text-white border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
                 <b>Միանալ</b>
               </button>
             </div>
@@ -523,7 +523,7 @@ function HomeMain() {
         </div>
 
         <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
-          <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] flex items-center text-white">
+          <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] flex items-center text-[white]">
             Level Up+ 4000
           </h2>
           <div className="flex gap-[10px] m-[10px] text-[20px]">
@@ -569,7 +569,7 @@ function HomeMain() {
               <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
             </div>
             <div className="flex justify-center">
-              <button className="w-[300px] h-[60px] text-white border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
                 <b>Միանալ</b>
               </button>
             </div>
@@ -577,7 +577,7 @@ function HomeMain() {
         </div>
 
         <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
-          <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-white">
+          <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-[white]">
             Level Up+ 5000
           </h2>
           <div className="flex gap-[10px] m-[10px] text-[20px]">
@@ -633,7 +633,7 @@ function HomeMain() {
                 <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
               </div>
               <div className="flex justify-center">
-                <button className="w-[300px] h-[60px] text-white border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+                <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
                   <b>Միանալ</b>
                 </button>
               </div>
@@ -642,7 +642,7 @@ function HomeMain() {
         </div>
 
         <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
-          <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-white">
+          <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-[white]">
             Level Up+ 12500
           </h2>
           <div className="flex gap-[10px] m-[10px] text-[20px]">
@@ -704,7 +704,7 @@ function HomeMain() {
             <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
           </div>
           <div className="flex justify-center">
-            <button className="w-[300px] h-[60px] text-white border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+            <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
               <b>Միանալ</b>
             </button>
           </div>

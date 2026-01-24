@@ -20,7 +20,7 @@
 //   return (
 //     <>
 //       <div
-//         className={`flex justify-between p-2.5 ${isDarkPage ? "bg-black text-white" : "bg-white text-black"}`}
+//         className={`flex justify-between p-2.5 ${isDarkPage ? "bg-black text-[white]" : "bg-white text-black"}`}
 //       >
 //         <div className="flex">
 //           <div className="flex gap-5 text-[13px] m-2.5">
@@ -34,7 +34,7 @@
 //         <div className="flex gap-5 mt-2.5 text-gray-500">
 //           <div className="flex gap-2.5 items-center">
 //             <i className="fa-solid fa-phone"></i>
-//             <p className={`${isDarkPage ? "text-white" : "text-black"}`}>
+//             <p className={`${isDarkPage ? "text-[white]" : "text-black"}`}>
 //               444 | 011 444 444
 //             </p>
 //           </div>
@@ -43,11 +43,11 @@
 //             <p>Օգնություն</p>
 //           </div>
 //           <div className="flex items-center cursor-pointer">
-//             <p className={`${isDarkPage ? "text-white" : "text-black"}`}>
+//             <p className={`${isDarkPage ? "text-[white]" : "text-black"}`}>
 //               Մուտք
 //             </p>
 //             <i
-//               className={`fa-solid fa-angle-down ml-1 ${isDarkPage ? "text-white" : "text-black"}`}
+//               className={`fa-solid fa-angle-down ml-1 ${isDarkPage ? "text-[white]" : "text-black"}`}
 //             ></i>
 //           </div>
 //           <div
@@ -55,7 +55,7 @@
 //           >
 //             <i className="fa-solid fa-globe"></i>
 //             <p
-//               className={`text-[14px] ${isDarkPage ? "text-white" : "text-black"}`}
+//               className={`text-[14px] ${isDarkPage ? "text-[white]" : "text-black"}`}
 //             >
 //               Հայ
 //             </p>
@@ -65,7 +65,7 @@
 //       </div>
 
 //       <div
-//         className={`flex justify-between px-2.5 items-center ${isDarkPage ? "bg-black text-white" : "bg-white text-black"}`}
+//         className={`flex justify-between px-2.5 items-center ${isDarkPage ? "bg-black text-[white]" : "bg-white text-black"}`}
 //       >
 //         <div className="flex items-center">
 //           <div className="ml-5">
@@ -77,7 +77,7 @@
 //             >
 //               <Link
 //                 to="/forhome"
-//                 className={`no-underline m-5 text-[13px] ${isDarkPage ? "text-white" : "text-black"}`}
+//                 className={`no-underline m-5 text-[13px] ${isDarkPage ? "text-[white]" : "text-black"}`}
 //               >
 //                 Տան համար
 //               </Link>
@@ -89,7 +89,7 @@
 //             >
 //               <Link
 //                 to="/phoneconnection"
-//                 className={`no-underline text-[13px] ${isDarkPage ? "text-white" : "text-black"}`}
+//                 className={`no-underline text-[13px] ${isDarkPage ? "text-[white]" : "text-black"}`}
 //               >
 //                 Շարժական կապ
 //               </Link>
@@ -101,7 +101,7 @@
 //             >
 //               <Link
 //                 to="/roaming"
-//                 className={`no-underline text-[13px] ${isDarkPage ? "text-white" : "text-black"}`}
+//                 className={`no-underline text-[13px] ${isDarkPage ? "text-[white]" : "text-black"}`}
 //               >
 //                 Ռոումինգ
 //               </Link>
@@ -112,7 +112,7 @@
 //             >
 //               <Link
 //                 to="/fiveg"
-//                 className={`no-underline text-[13px] whitespace-nowrap ${isDarkPage ? "text-white" : "text-black"}`}
+//                 className={`no-underline text-[13px] whitespace-nowrap ${isDarkPage ? "text-[white]" : "text-black"}`}
 //               >
 //                 5G ցանց{" "}
 //                 <span className="text-[12px] bg-[#7ce00b] text-black px-1.5 py-0.5 rounded-md ml-1">
@@ -126,7 +126,7 @@
 //             >
 //               <Link
 //                 to="/uplay"
-//                 className={`no-underline text-[13px] whitespace-nowrap ${isDarkPage ? "text-white" : "text-black"}`}
+//                 className={`no-underline text-[13px] whitespace-nowrap ${isDarkPage ? "text-[white]" : "text-black"}`}
 //               >
 //                 Uplay{" "}
 //                 <span className="text-[12px] bg-[#7ce00b] text-black px-1.5 py-0.5 rounded-md ml-1">
