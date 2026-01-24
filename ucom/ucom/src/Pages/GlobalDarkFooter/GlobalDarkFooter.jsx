@@ -45,8 +45,6 @@ function GlobalDarkFooter() {
             </div>
           </div>
         </div>
-
-        {/* Մաս 2: Ucom ընկերություն */}
         <div className="flex mt-[50px] ml-[10px]">
           <div className="text-[10px] relative left-[50px] leading-relaxed">
             <p>
@@ -71,7 +69,6 @@ function GlobalDarkFooter() {
           </div>
         </div>
 
-        {/* Մաս 3: Օգնություն */}
         <div className="flex mt-[50px] ml-4">
           <div className="text-[10px] leading-relaxed">
             <p>
@@ -85,8 +82,6 @@ function GlobalDarkFooter() {
             </p>
           </div>
         </div>
-
-        {/* Մաս 4: Տեղեկատվություն */}
         <div className="flex mt-[50px] ml-[10px]">
           <div className="text-[10px] leading-[1.8]">
             <p>
@@ -118,8 +113,6 @@ function GlobalDarkFooter() {
             </p>
           </div>
         </div>
-
-        {/* Մաս 5: Հավելվածներ և Իկոններ */}
         <div className="mt-[30px] ml-[100px]">
           <div className="flex flex-col gap-5">
             <div className="flex gap-[10px] items-center">

@@ -1,446 +1,3 @@
-// import "./HomeMain.css";
-
-// function HomeMain() {
-//   return (
-//     <>
-//       <div className="contentImgDiv">
-//         <img id="contentImg" src="/contentImg.webp" alt="" />
-//       </div>
-
-//       <div className="imgCards">
-//         <div className="cardImg">
-//           <img className="img" src="/iphone17.webp" alt="" />
-//         </div>
-//         <div className="cardImg">
-//           <img className="img" src="/honor.webp" alt="" />
-//         </div>
-//         <div className="cardImg">
-//           <img className="img" src="/applewatch.webp" alt="" />
-//         </div>
-//         <div className="cardImg">
-//           <img className="img" src="/star.webp" alt="" />
-//         </div>
-//       </div>
-//       <div className="levelUpCards">
-//         <div className="lvlUpCard1">
-//           <h2 className="lvlUpTitle">Level Up+ 3000</h2>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-earth-africa icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>30 ԳԲ</b>
-//               </span>{" "}
-//               ինտերնետ
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-mobile icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>1500</b>
-//               </span>{" "}
-//               րոպե
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-regular fa-comment icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>300</b>
-//               </span>{" "}
-//               SMS
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <img src="/uplay.png" alt="" className="uplayLogo" />
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>35</b>
-//               </span>{" "}
-//               հեռուստաալիք՝ <br />
-//               <span className="uplayspan">Uplay հարթակում</span>
-//             </p>
-//           </div>
-//           <div className="price">
-//             <h1 className="priceText">3 000֏</h1>
-//             <p className="more">
-//               <b>Ավելին</b>
-//             </p>
-//           </div>
-//           <div className="btn">
-//             <button className="joinBtnLvlUp">
-//               <b>Միանալ</b>
-//             </button>
-//           </div>
-//         </div>
-
-//         <div className="lvlUpCard1">
-//           <h2 className="lvlUpTitle">Level Up+ 4000</h2>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-earth-africa icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>Անսահմանափակ</b>
-//               </span>{" "}
-//               ինտերնետ
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-mobile icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>700</b>
-//               </span>{" "}
-//               րոպե
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-regular fa-comment icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>300</b>
-//               </span>{" "}
-//               SMS
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <img src="/uplay.png" alt="" className="uplayLogo" />
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>35</b>
-//               </span>{" "}
-//               հեռուստաալիք՝ <br />
-//               <span className="uplayspan">Uplay հարթակում</span>
-//             </p>
-//           </div>
-//           <div className="priceAndText">
-//             <div className="price2">
-//               <h1 className="priceText">4 000֏</h1>
-//               <p className="more">
-//                 <b>Ավելին</b>
-//               </p>
-//             </div>
-//             <div className="btn">
-//               <button className="joinBtnLvlUp2">
-//                 <b>Միանալ</b>
-//               </button>
-//             </div>
-//           </div>
-//         </div>
-
-//         <div className="lvlUpCard1">
-//           <h2 className="lvlUpTitle">Level Up+ 5000</h2>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-earth-africa icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>Անսահմանափակ</b>
-//               </span>{" "}
-//               ինտերնետ
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-mobile icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>3000</b>
-//               </span>{" "}
-//               րոպե
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-regular fa-comment icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>1000</b>
-//               </span>{" "}
-//               SMS
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-wifi icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>200մբ</b>
-//               </span>{" "}
-//               ռոումինգում
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <img src="/uplay.png" alt="" className="uplayLogo" />
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>35</b>
-//               </span>{" "}
-//               հեռուստաալիք՝ <br />
-//               <span className="uplayspan">Uplay հարթակում</span>
-//             </p>
-//           </div>
-//           <div className="priceAndText2">
-//             <div className="priceAndText">
-//               <div className="price3">
-//                 <h1 className="priceText">5 000֏</h1>
-//                 <p className="more">
-//                   <b>Ավելին</b>
-//                 </p>
-//               </div>
-//               <div className="btn">
-//                 <button className="joinBtnLvlUp3">
-//                   <b>Միանալ</b>
-//                 </button>
-//               </div>
-//             </div>
-//           </div>
-//         </div>
-
-//         <div className="lvlUpCard1">
-//           <h2 className="lvlUpTitle">Level Up+ 12500</h2>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-earth-africa icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>Super Wi-Fi սարք</b>
-//               </span>
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-regular fa-house icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>400 Մբ/վ</b>
-//               </span>{" "}
-//               տան ինտերնետ
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <img src="/uplay.png" alt="" className="uplayLogo" />
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>200+</b>
-//               </span>{" "}
-//               հեռուստաալիք՝ <br />
-//               <span className="uplayspan">Uplay հարթակում</span>
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-ticket icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>Անվճար</b>
-//               </span>{" "}
-//               Premium WiFi Plus սարք, <br /> Smart TV box
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-regular fa-comment icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>1000</b>
-//               </span>{" "}
-//               SMS
-//             </p>
-//           </div>
-//           <div className="iconsAndText">
-//             <i className="fa-solid fa-mobile icons"></i>
-//             <p className="wifiText">
-//               <span className="gb">
-//                 <b>3000</b>
-//               </span>{" "}
-//               րոպե
-//             </p>
-//           </div>
-//           <div className="price4LvlUp">
-//             <h1 className="priceText">12 500֏</h1>
-//             <p className="more">
-//               <b>Ավելին</b>
-//             </p>
-//           </div>
-//           <div className="btn">
-//             <button className="joinBtnLvlUp4">
-//               <b>Միանալ</b>
-//             </button>
-//           </div>
-//         </div>
-//       </div>
-
-//       <div className="bigTitleDiv">
-//         <h1 className="bigTitle">Դարձեք Ucom-ի բաժանորդ Ձեր հեռախոսահամարով</h1>
-//       </div>
-
-//       <div className="subCards">
-//         <div className="subCard">
-//           <p className="num">1</p>
-//           <p className="subText">
-//             <b>Լրացրեք դիմում հայտը</b>
-//           </p>
-//         </div>
-//         <div className="subCard">
-//           <p className="num">2</p>
-//           <p className="subText">
-//             <b>
-//               1 աշխատանքային օրվա <br />
-//               ընթացքում Ձեր <br />
-//               հեռախոսահամարը կտեղափոխվի
-//               <br /> Ucom ցանց
-//             </b>
-//           </p>
-//         </div>
-//         <div className="subCard">
-//           <p className="num">3</p>
-//           <p className="subText">
-//             <b>
-//               Տեղադրեք քարտը հեռախոսի մեջ և <br /> վայելեք շփումը
-//             </b>
-//           </p>
-//         </div>
-//       </div>
-
-//       <div className="phoneNumberMoveDiv">
-//         <h2 className="phoneNumberTitle">Բջջային համարի տեղափոխում</h2>
-//         <p className="phonenmText">
-//           Ուզում եք միանալ Ucom-ին, բայց չե՞ք ցանկանում փոխել այլ օպերատորի Ձեր
-//           հեռախոսահամարը: Պարզապես լրացրեք անհրաժեշտ տվյալները ստորև, միացեք
-//           Ucom-ին:
-//         </p>
-//         <div className="userIconandText">
-//           <i className="fa-solid fa-user user"></i>
-//           <p className="userText">Տեղափոխվող համարների քանակը անսահմանափակ է</p>
-//         </div>
-//         <div className="userIconandText">
-//           <i className="fa-solid fa-sim-card user"></i>
-//           <p className="userText">Համարը Ucom-ի ցանց տեղափոխելն անվճար է</p>
-//         </div>
-//         <div className="buttons">
-//           <button className="phoneNumberJoinButton">
-//             <b>Միանալ</b>
-//           </button>
-//           <button className="moreBtn">
-//             <b>Ավելին</b>
-//           </button>
-//         </div>
-//       </div>
-
-//       <div className="mobileIdDiv">
-//         <div className="divImg">
-//           <img src="/Esim.webp" alt="" className="esimImg" />
-//         </div>
-//         <div className="eSimTextes">
-//           <h1 className="idTitle">
-//             <b>Mobile ID</b>
-//           </h1>
-//           <p className="idText">
-//             Mobile ID ծառայության շնորհիվ կարող եք անցնել նույնականացում և
-//             ստորագրել <br />
-//             փաստաթղթեր էլեկտրոնային եղանակով՝ արագ և անվտանգ։ Ծառայությունը{" "}
-//             <br />
-//             հասանելի է վավեր նույնականացման քարտ ունեցող բոլոր ֆիզիկական անձանց։
-//           </p>
-//           <button className="detailBtn">
-//             <b>Մանրամասն</b>
-//           </button>
-//         </div>
-//       </div>
-
-//       <div className="chargeDiv">
-//         <div className="firstDiv">
-//           <h1 className="cahrgeTitle">Լիցքավորեք Ձեր հաշիվն առցանց</h1>
-//           <p className="chargeText">
-//             Մուտքագրեք Ձեր Ucom շարժական կամ ֆիքսված ծառայությունների համարը:
-//           </p>
-//           <p className="phoneNumberText2">Հեռախոսահամար</p>
-//           <p className="entryPhoneNumber">Մուտքագրեք հեռախոսահամարը</p>
-//           <div className="inputAndPay">
-//             <input className="input" placeholder="xx xxx xxx" type="text" />
-//             <div className="walletBtnDiv">
-//               <i className="fa-solid fa-wallet"></i>
-//               <p className="payText2">Վճարել</p>
-//             </div>
-//           </div>
-//         </div>
-//         <div className="secondDiv">
-//           <h1 className="cahrgeTitle">Ucom հավելվածներ</h1>
-//           <p className="chargeText">
-//             Բացահայտեք հարմարավետության նոր ձևաչափ մեր <br /> նորարարական
-//             բջջային հավելվածների միջոցով։
-//           </p>
-//           <div className="ucomTypesDiv">
-//             <img src="/ucom.png" alt="" className="ucomTypes" />
-//             <p className="ucomTypesText">Ucom</p>
-//           </div>
-//           <div className="ucomTypesDiv">
-//             <img src="/UplayWithBg.png" alt="" className="ucomTypes" />
-//             <p className="ucomTypesText">Uplay</p>
-//           </div>
-//           <div className="ucomTypesDiv">
-//             <img src="/Upay.svg" alt="" className="ucomTypes" />
-//             <p className="ucomTypesText">Upay</p>
-//           </div>
-//           <div className="ucomTypesDiv">
-//             <img src="/Ukid.svg" alt="" className="ucomTypes" />
-//             <p className="ucomTypesText">uKid</p>
-//           </div>
-//         </div>
-//       </div>
-
-//       <div className="packages">
-//         <div className="forFamily">
-//           <div className="info">
-//             <h2 className="familyTitle">Ընտանիքի համար</h2>
-//             <p className="familyText">
-//               Տան ինտերնետ, բջջային <br /> ծառայություններ և TV
-//             </p>
-//           </div>
-//           <div className="familyImgDiv">
-//             <img src="/house.png" className="familyImg" alt="" />
-//           </div>
-//         </div>
-//         <div className="forFamily">
-//           <div className="info">
-//             <h2 className="familyTitle">Անհատների համար</h2>
-//             <p className="familyText">Փաթեթներ (ինտերնետ, զանգեր և SMS)</p>
-//           </div>
-//           <div className="familyImgDiv">
-//             <img src="/personal.png" className="familyImg" alt="" />
-//           </div>
-//         </div>
-//       </div>
-
-//       <h1 className="newsTitle">Նորություններ</h1>
-
-//       <div className="newsCards">
-//         <div className="newsCard">
-//           <img src="/geo.webp" alt="" className="newsCardImg" />
-//           <p className="newsTitle2">Դեկտեմբեր 26, 2025</p>
-//           <p className="newsText">
-//             Վերաբացվեց Ucom-ի վաճառքի և սպասարկման <br /> կենտրոնը Տիգրան Մեծի
-//             պողոտայում
-//           </p>
-//         </div>
-//         <div className="newsCard">
-//           <img src="/smart.webp" alt="" className="newsCardImg" />
-//           <p className="newsTitle2">Դեկտեմբեր 19, 2025</p>
-//           <p className="newsText">
-//             Ucom-ի աջակցությամբ «Արևորդի» ՀԿ-ն <br />
-//             իրականացնում է «Խելացի թռչնադիտարկում» <br />
-//             կրթական ծրագիրը
-//           </p>
-//         </div>
-//         <div className="newsCard">
-//           <img src="/5G.webp" alt="" className="newsCardImg" />
-//           <p className="newsTitle2">Դեկտեմբեր 16, 2025</p>
-//           <p className="newsText">
-//             Ամենալայն 5G ծածկույթի ապահովում, Uplay <br />
-//             հարթակի գործարկում, Cerillion-ի ներդնում․ <br />
-//             Ucom-ն ամփոփում է 2025 թվականը
-//           </p>
-//         </div>
-//       </div>
-//     </>
-//   );
-// }
-
-// export default HomeMain;
-
 import React from "react";
 
 function HomeMain() {
@@ -449,24 +6,36 @@ function HomeMain() {
       <div className="p-[20px]">
         <img className="w-full rounded-[20px]" src="/contentImg.webp" alt="" />
       </div>
-
       <div className="flex justify-evenly items-center gap-[10px]">
-        {[
-          "/iphone17.webp",
-          "/honor.webp",
-          "/applewatch.webp",
-          "/star.webp",
-        ].map((src, index) => (
-          <div key={index} className="cardImg">
-            <img
-              className="w-[300px] h-[451px] rounded-[20px]"
-              src={src}
-              alt=""
-            />
-          </div>
-        ))}
+        <div className="cardImg">
+          <img
+            src="/iphone17.webp"
+            alt="iPhone 17"
+            className="w-[300px] h-[451px] rounded-[20px] object-cover shadow-md"
+          />
+        </div>
+        <div className="cardImg">
+          <img
+            src="/honor.webp"
+            alt="Honor"
+            className="w-[300px] h-[451px] rounded-[20px] object-cover shadow-md"
+          />
+        </div>
+        <div className="cardImg">
+          <img
+            src="/applewatch.webp"
+            alt="Apple Watch"
+            className="w-[300px] h-[451px] rounded-[20px] object-cover shadow-md"
+          />
+        </div>
+        <div className="cardImg">
+          <img
+            src="/star.webp"
+            alt="Star"
+            className="w-[300px] h-[451px] rounded-[20px] object-cover shadow-md"
+          />
+        </div>
       </div>
-
       <div className="flex mt-[280px] ml-[20px]">
         <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
           <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
@@ -698,7 +267,7 @@ function HomeMain() {
               </span>{" "}
               րոպե
             </p>
-          </div> 
+          </div>
           <div className="flex justify-between p-[10px] mt-[30px]">
             <h1 className="text-[2em] font-bold">12 500֏</h1>
             <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
@@ -718,26 +287,38 @@ function HomeMain() {
       </div>
 
       <div className="flex justify-around mt-[40px]">
-        {[
-          { num: "1", text: "Լրացրեք դիմում հայտը" },
-          {
-            num: "2",
-            text: "1 աշխատանքային օրվա ընթացքում Ձեր հեռախոսահամարը կտեղափոխվի Ucom ցան",
-          },
-          { num: "3", text: "Տեղադրեք քարտը հեռախոսի մեջ և վայելեք շփումը" },
-        ].map((item, i) => (
-          <div
-            key={i}
-            className="w-[431px] h-[266px] border-[0.1px] border-whitesmoke rounded-[20px]"
-          >
-            <p className="text-[28px] rounded-full bg-[#f2f2f2] w-[45px] h-[37px] text-center pt-[5px] mt-[40px] ml-[20px] flex items-center justify-center">
-              {item.num}
-            </p>
-            <p className="ml-[20px] mt-[20px] text-[20px]">
-              <b>{item.text}</b>
+        <div className="flex flex-wrap gap-6 justify-center p-5">
+          <div className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] p-10 flex flex-col items-start bg-white shadow-sm">
+            <div className="text-[28px] ml-[20px] mt-[20px] rounded-[100%] bg-[#f2f2f2] w-[50px] h-[50px] flex items-center justify-center font-medium">
+              1
+            </div>
+            <p className="mt-6 text-[20px] leading-tight text-[#1a1a1a]">
+              <span className="m-[20px]">Լրացրեք դիմում հայտը</span>
             </p>
           </div>
-        ))}
+
+          <div className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] p-10 flex flex-col items-start bg-white shadow-sm">
+            <div className="text-[28px] ml-[20px] mt-[20px] rounded-full bg-[#f2f2f2] w-[50px] h-[50px] flex items-center justify-center font-medium">
+              2
+            </div>
+            <p className="mt-6 text-[20px] ml-[20px] leading-tight text-[#1a1a1a]">
+              <span className="font-bold">
+                1 աշխատանքային օրվա ընթացքում Ձեր հեռախոսահամարը կտեղափոխվի Ucom
+                ցանց
+              </span>
+            </p>
+          </div>
+          <div className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] p-10 flex flex-col items-start bg-white shadow-sm">
+            <div className="text-[28px] ml-[20px] mt-[20px] rounded-full bg-[#f2f2f2] w-[50px] h-[50px] flex items-center justify-center font-medium">
+              3
+            </div>
+            <p className="mt-6 text-[20px] ml-[20px] leading-tight text-[#1a1a1a]">
+              <span className="font-bold">
+                Տեղադրեք քարտը հեռախոսի մեջ և վայելեք շփումը
+              </span>
+            </p>
+          </div>
+        </div>
       </div>
 
       <div className="mt-10">

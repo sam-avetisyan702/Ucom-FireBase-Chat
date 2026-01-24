@@ -16,7 +16,6 @@ function GlobalDarkHeader() {
 
   return (
     <>
-      {/* Top Header */}
       <div className="flex justify-between p-[10px]">
         <div>
           <div className="flex gap-5 text-[13px] m-[10px]">
@@ -46,8 +45,6 @@ function GlobalDarkHeader() {
           </div>
         </div>
       </div>
-
-      {/* Bottom Header */}
       <div className="flex justify-between pl-[10px] pr-[10px]">
         <div className="flex w-[1000px]">
           <div>
