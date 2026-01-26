@@ -1,6 +1,5 @@
-import "./ForHome.css";
 import GlobalHeader from "../GlobalHeader/GlobalHeader";
-import ForHomeMain from "./ForHomeComponents/ForHomeMain/ForHomeMain";
+import ForHomeMain from "../../Componnents/ForHomeMain";
 import GlobalFooter from "../GlobalFooter/GlobalFooter";
 
 function ForHome() {

@@ -1,6 +1,5 @@
-import "./Roaming.css";
 import GlobalHeader from "../GlobalHeader/GlobalHeader";
-import RoamingMain from "./RoamingComponnets/RoamingMain/RoamingMain";
+import RoamingMain from "../../Componnents/RoamingMain";
 import GlobalFooter from "../GlobalFooter/GlobalFooter";
 
 function Roaming() {

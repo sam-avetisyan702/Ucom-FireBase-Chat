@@ -1,6 +1,5 @@
-import "./Home.css";
 import GlobalHeader from "../GlobalHeader/GlobalHeader";
-import HomeMain from "./HomeComponents/HomeMain/HomeMain";
+import HomeMain from "../../Componnents/HomeMain";
 import GlobalFooter from "../GlobalFooter/GlobalFooter";
 function Home() {
   return (
