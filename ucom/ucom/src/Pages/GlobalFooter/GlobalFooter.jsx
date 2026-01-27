@@ -2,7 +2,7 @@ import React from "react";
 
 function GlobalFooter() {
   return (
-    <footer className="flex flex-wrap justify-around bg-[#f3f3f3] w-full py-[40px] px-[20px] mt-[70px]">
+    <footer className="flex flex-wrap justify-around bg-[#f3f3f3] w-full py-[40px] px-[20px] mt-[70px] max-[1300px]:w-[1350px]">
       <div className="bg-[white] max-w-[280px] p-[20px] rounded-[20px]">
         <div className="flex flex-col gap-4">
           <div>

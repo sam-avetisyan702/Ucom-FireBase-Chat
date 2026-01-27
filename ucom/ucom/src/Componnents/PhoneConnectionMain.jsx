@@ -24,7 +24,7 @@ function PhoneConnectionMain() {
         </div>
       </div>
 
-      <div className="flex mt-[50px]">
+      <div className="flex mt-[50px] flex-wrap">
         <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
           <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
             Level Up+ 2500
