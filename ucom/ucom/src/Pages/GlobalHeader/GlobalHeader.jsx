@@ -19,22 +19,22 @@ function GlobalHeader() {
 
   return (
     <>
-      <header className="flex flex-col justify-center mx-auto sticky top-0 z-[50] px-[4] sm:px-[6] lg:px-[8] w-[full]">
+      <header className="flex justify-center flex-col alight-center sticky top-0 z-[50] max-[1322px]:justify-center max-[1286px]:ml-[20p] max-[1249px]:ml-[50px]">
         <div
-          className={`flex justify-between p-2.5 max-[1272px]:bg-[#f7f8f7] w-full ${isDarkPage ? "bg-black text-[white]" : "bg-white text-black"}`}
+          className={`flex justify-between ml-[20px] p-2.5 w-[full] ${isDarkPage ? "bg-black text-[white]" : "bg-white text-black"}`}
         >
           <div className="flex">
             <div className="flex gap-5 text-[13px] m-2.5">
               <p className="m-[10px] border-b-2 border-[#7ce00b] h-[25px] cursor-pointer max-[1179px]:hidden">
                 Անհատներ
               </p>
-              <p className="cursor-pointer m-[10px]  max-[1179px]:hidden">
+              <p className="cursor-pointer m-[10px] max-[1179px]:hidden">
                 Բիզնես
               </p>
             </div>
           </div>
 
-          <div className="flex gap-5 mt-2.5 text-gray-500 max-[1292px]:text-[13.5px] relative left-[50px] max-[1259px]:relative left-[0px]">
+          <div className="flex gap-5 mt-2.5 text-gray-500"> 
             <div className="flex gap-2.5 items-center m-[15px]">
               <i className="fa-solid fa-phone"></i>
               <p className={`${isDarkPage ? "text-[white]" : "text-black"}`}>
@@ -68,7 +68,7 @@ function GlobalHeader() {
         </div>
 
         <div
-          className={`flex justify-between px-2.5 items-center ${isDarkPage ? "bg-black text-[white]" : "bg-white text-black"}`}
+          className={`flex justify-between px-2.5 items-center w-full max-w-[1400px] mx-auto ${isDarkPage ? "bg-black text-[white]" : "bg-white text-black"}`}
         >
           <div className="flex items-center">
             <div className="ml-5">
@@ -144,7 +144,7 @@ function GlobalHeader() {
             </div>
           </div>
 
-          <div className="flex gap-5 items-center max-[1292px]:relative left-[20px] max-[1259px]:relative left-[80px]">
+          <div className="flex gap-5 items-center overflow-x-hidden">
             <i className="fa-solid fa-magnifying-glass mt-[10px] text-xl text-gray-500 cursor-pointer max-[1179px]:text-[25px]"></i>
             <div className="flex m-[15px] items-center gap-1.5 mt-1 cursor-pointer ">
               <i className="fa-solid fa-cart-shopping max-[1179px]:text-[25px] max-[574px]:text-[20px]"></i>
