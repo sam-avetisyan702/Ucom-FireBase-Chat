@@ -4,17 +4,19 @@ function HomeMain() {
   return (
     <>
       <div className="main">
-        <div className="flex justify-center align-center w-[100%] max-[1284px]:ml-[30px] max-[1250px]:ml-[40px] max-[1224px]:justify-center w-[1250px]">
-          <div className="flex justify-center p-[20px] max-[1300px]:w-[100%] ml-[0px] max-[1430px]:w-[100%]">
-            <img
-              className="w-[100%] rounded-[20px]"
-              src="/contentImg.webp"
-              alt=""
-            />
+        <div className="flex justify-center mt-[50px] w-[100%] max-[1294px]:w-[1340px] items-center align-center">
+          <div className="flex justify-center align-center">
+            <div className="flex justify-center items-center">
+              <img
+                className="w-[97%] rounded-[20px] max-[1294px]:w-[1300px] max-[1250px]:w-[1250px] max-[1238px]:w-[1350px max-[1188px]:w-[1250px]"
+                src="/contentImg.webp"
+                alt=""
+              />
+            </div>
           </div>
         </div>
         <div className="flex flex-col justify-evenly w-[1250px]">
-          <div className="flex gap-[100px] justify-evenly mt-[50px] w-[100%]">
+          <div className="flex gap-[100px] justify-evenly mt-[50px]">
             <div className="cardImg max-[1250px]:hidden">
               <img
                 src="/iphone17.webp"
