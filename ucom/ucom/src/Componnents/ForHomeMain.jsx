@@ -31,8 +31,8 @@ function ForHomeMain() {
         </div>
       </div>
 
-      <div className="flex justify-around flex-wrap px-4 gap-4">
-        <div className="w-[313px] transition-all text-[18px] duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)]">
+      <div className="flex justify-around w-[100%] flex-wrap px-4 gap-4 max-[1290px]:justify-evenly w-[100%]">
+        <div className="w-[313px] transition-all text-[18px] duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1290px]:w-[380px]">
           <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
             <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">Unity 8000</h1>
           </div>
@@ -76,13 +76,13 @@ function ForHomeMain() {
               </p>
             </div>
             <div className="flex justify-center mt-4">
-              <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21]">
+              <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21] max-[1290px]:w-[370px]">
                 <b>Միանալ</b>
               </button>
             </div>
           </div>
         </div>
-        <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)]">
+        <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1290px]:w-[370px]">
           <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
             <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
               Unity 10900
@@ -142,15 +142,17 @@ function ForHomeMain() {
               </p>
             </div>
             <div className="flex justify-center mt-4">
-              <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21]">
+              <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21] max-[1290px]:w-[370px]">
                 <b>Միանալ</b>
               </button>
             </div>
           </div>
         </div>
-        <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)]">
+        <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1290px]:w-[370px]">
           <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
-            <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">Unity 12500</h1>
+            <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
+              Unity 12500
+            </h1>
           </div>
           <div className="flex gap-[10px] m-[15px]">
             <i className="icon fa-solid fa-wifi text-[#7ce00b]"></i>
@@ -165,7 +167,11 @@ function ForHomeMain() {
             </p>
           </div>
           <div className="flex gap-[10px] m-[15px]">
-            <img className="icon w-[30px] h-[30px]" src="public/uplay.png" alt="" />
+            <img
+              className="icon w-[30px] h-[30px]"
+              src="public/uplay.png"
+              alt=""
+            />
             <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
               200+
               <span className="text-gray-500">
@@ -205,16 +211,18 @@ function ForHomeMain() {
               </p>
             </div>
             <div className="flex justify-center mt-4">
-              <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21]">
+              <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21] max-[1290px]:w-[370px]">
                 <b>Միանալ</b>
               </button>
             </div>
           </div>
         </div>
 
-        <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)]">
+        <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1298px]:hidden">
           <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
-            <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">Unity 16000</h1>
+            <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
+              Unity 16000
+            </h1>
           </div>
           <div className="flex gap-[10px] m-[15px]">
             <i className="icon fa-solid fa-wifi text-[#7ce00b]"></i>
@@ -295,8 +303,8 @@ function ForHomeMain() {
         </p>
       </div>
 
-      <div className="flex flex-wrap gap-[1px] justify-center mt-[100px] px-4">
-        <div className="flex border border-black w-[647px] rounded-[20px] mb-4">
+      <div className="flex flex-wrap gap-[1px] w-[100%] justify-center mt-[100px] px-4 max-[1290px]:gap-[30px] w-[1350px]">
+        <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px]">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
               <b>
@@ -324,7 +332,7 @@ function ForHomeMain() {
           </div>
         </div>
 
-        <div className="flex border border-black w-[647px] rounded-[20px] mb-4">
+        <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px]">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
               <b>
@@ -351,7 +359,7 @@ function ForHomeMain() {
           </div>
         </div>
 
-        <div className="flex border border-black w-[647px] rounded-[20px] mb-4">
+        <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px]">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
               <b>Unity ընկեր</b>
@@ -375,7 +383,7 @@ function ForHomeMain() {
           </div>
         </div>
 
-        <div className="flex border border-black w-[647px] rounded-[20px] mb-4">
+        <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px]">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
               <b>Premium Wi-Fi+</b>
