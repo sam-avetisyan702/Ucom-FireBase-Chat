@@ -24,8 +24,8 @@ function PhoneConnectionMain() {
         </div>
       </div>
 
-      <div className="flex mt-[50px] flex-wrap">
-        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
+      <div className="flex mt-[50px] justify-center flex-wrap max-[1291px]:justify-evenly max-[1265px]:ml-[70px] max-[1200px]:ml-[200px]">
+        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1298px]:w-[380px]">
           <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
             Level Up+ 2500
           </h2>
@@ -72,13 +72,13 @@ function PhoneConnectionMain() {
               <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
             </div>
             <div className="flex justify-center">
-              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14] max-[1298px]:w-[370px]">
                 <b>Միանալ</b>
               </button>
             </div>
           </div>
         </div>
-        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
+        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1298px]:w-[380px]">
           <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
             Level Up+ 3000
           </h2>
@@ -125,14 +125,14 @@ function PhoneConnectionMain() {
               <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
             </div>
             <div className="flex justify-center">
-              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14] max-[1298px]:w-[370px]">
                 <b>Միանալ</b>
               </button>
             </div>
           </div>
         </div>
 
-        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
+        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1298px]:w-[380px] max-[1210px]:hidden">
           <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] flex items-center text-[white]">
             Level Up+ 4000
           </h2>
@@ -173,21 +173,21 @@ function PhoneConnectionMain() {
               <span className="text-[#6dbd11]">Uplay հարթակում</span>
             </p>
           </div>
-          <div className="mt-[130px]">
+          <div className="mt-[130px] max-[1298px]:mt-[152px]">
             <div className="flex justify-between p-[10px]">
               <h1 className="text-[2em] font-bold">4 000֏</h1>
               <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
             </div>
             <div className="flex justify-center">
-              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
+              <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14] max-[1298px]:w-[370px]">
                 <b>Միանալ</b>
               </button>
             </div>
           </div>
         </div>
 
-        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]">
-          <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-[white]">
+        <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1325px]:hidden">
+          <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-[white] ">
             Level Up+ 5000
           </h2>
           <div className="flex gap-[10px] m-[10px] text-[20px]">
@@ -252,8 +252,8 @@ function PhoneConnectionMain() {
         </div>
       </div>
 
-      <div className="flex flex-wrap gap-[50px] justify-center mt-[100px]">
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girlPhoneInHand.png')] bg-[length:50%] bg-no-repeat bg-right">
+      <div className="flex flex-wrap gap-[10px] justify-center mt-[100px] max-[1305px]:w-[1350px]">
+        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girlPhoneInHand.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
               <b>Level Up Ուսանողական</b>
@@ -263,12 +263,12 @@ function PhoneConnectionMain() {
               առաջարկին և ստացեք մինչև 3 անգամ ավելի <br />
               շատ ինտերնետ 2 տարի ժամկետով։
             </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[150px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
+            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[150px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
               Մանրամասն
             </button>
           </div>
         </div>
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/unityInPhone.png')] bg-[length:50%] bg-no-repeat bg-right">
+        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/unityInPhone.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
               <b>Էքստրա 3 ԳԲ փաթեթ</b>
@@ -276,12 +276,12 @@ function PhoneConnectionMain() {
             <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
               Էքստրա 3 ԳԲ փաթեթ Level Up-ի և Unity-ի <br /> համար։
             </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[175px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
+            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[175px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
               Մանրամասն
             </button>
           </div>
         </div>
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/camerMan.png')] bg-[length:50%] bg-no-repeat bg-right">
+        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/camerMan.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
               <b>uWelcome</b>
@@ -290,12 +290,12 @@ function PhoneConnectionMain() {
               Հատուկ առաջարկ զբոսաշրջիկների համար՝ <br /> անսահմանափակ ինտերնետ
               2500 ֏/15 օր։
             </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[180px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
+            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[180px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
               Մանրամասն
             </button>
           </div>
         </div>
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girl.png')] bg-[length:50%] bg-no-repeat bg-right">
+        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girl.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
               <b>uՊարզ</b>
@@ -307,12 +307,12 @@ function PhoneConnectionMain() {
               հետ և երբ ուզում եք միևնույն` 25 դրամ/րոպե <br />
               սակագնով։
             </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[100px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
+            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[100px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
               Մանրամասն
             </button>
           </div>
         </div>
-        <div className="flex border border-black w-[677px] h-[400px] rounded-[20px] bg-[url('../public/packages.png')] bg-[length:50%] bg-no-repeat bg-right">
+        <div className="flex border border-black w-[677px] h-[400px] rounded-[20px] bg-[url('../public/packages.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
           <div className="m-[30px] gap-5">
             <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
               <b>
@@ -327,7 +327,7 @@ function PhoneConnectionMain() {
               ակտիվացնելու դեպքում կստանաք կրկնակի <br />
               ծավալով ինտերնետ նույն վճարի դիմաց։
             </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[70px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
+            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[70px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
               Մանրամասն
             </button>
           </div>
