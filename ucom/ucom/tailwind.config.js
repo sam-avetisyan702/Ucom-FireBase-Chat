@@ -1,11 +1,20 @@
-/** @type {import('tailwindcss').Config} */
-export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}", // Սա թույլ է տալիս Tailwind-ին կարդալ բոլոր React ֆայլերը
-  ],
+module.exports = {
   theme: {
-    extend: {},
-  },
-  plugins: [],
+    extend: {
+      keyframes: {
+        goRight: {
+          from: { left: '-619px' },
+          to: { left: '0px' }
+        },
+        goLeft: {
+          from: { right: '-619px' },
+          to: { right: '0px' }
+        }
+      },
+      animation: {
+        goRight: 'goRight 2s',
+        goLeft: 'goLeft 2s'
+      }
+    }
+  }
 }
