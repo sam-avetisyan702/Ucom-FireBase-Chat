@@ -1,6 +1,6 @@
-import GlobalDarkHeader from "../GlobalDarkHeader/GlobalDarkHeader";
-import FiveGMain from "./FiveGComponnets/FiveGMain/FiveGMain";
-import GlobalDarkFooter from "../GlobalDarkFooter/GlobalDarkFooter";
+import GlobalDarkHeader from "../../Componnents/GlobalDarkHeader";
+import FiveGMain from "../../Componnents/FiveGMain";
+import GlobalDarkFooter from "../../Componnents/GlobalDarkFooter";
 function FiveG() {
   return (
     <>

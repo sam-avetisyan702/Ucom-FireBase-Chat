@@ -1,6 +1,6 @@
-import GlobalHeader from "../GlobalHeader/GlobalHeader";
+import GlobalHeader from "../../Componnents/GlobalHeader";
 import RoamingMain from "../../Componnents/RoamingMain";
-import GlobalFooter from "../GlobalFooter/GlobalFooter";
+import GlobalFooter from "../../Componnents/GlobalFooter";
 
 function Roaming() {
   return (

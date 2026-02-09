@@ -1,6 +1,6 @@
-import GlobalHeader from "../GlobalHeader/GlobalHeader";
+import GlobalHeader from "../../Componnents/GlobalHeader";
 import PhoneConnectionMain from "../../Componnents/PhoneConnectionMain";
-import GlobalFooter from "../GlobalFooter/GlobalFooter";
+import GlobalFooter from "../../Componnents/GlobalFooter";
 function PhoneConnection() {
   return (
     <>

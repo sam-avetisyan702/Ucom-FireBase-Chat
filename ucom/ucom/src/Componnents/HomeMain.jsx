@@ -15,8 +15,8 @@ function HomeMain() {
             </div>
           </div>
         </div>
-        <div className="flex flex-col justify-evenly w-[1250px]">
-          <div className="flex gap-[100px] justify-evenly mt-[50px]">
+        <div className="flex flex-col justify-center w-[1350px]">
+          <div className="flex justify-evenly mt-[50px]">
             <div className="cardImg max-[1250px]:hidden">
               <img
                 src="/iphone17.webp"
