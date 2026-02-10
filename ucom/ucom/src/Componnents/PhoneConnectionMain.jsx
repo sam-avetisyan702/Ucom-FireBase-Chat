@@ -1,3 +1,118 @@
+{
+  /* <div className="flex flex-wrap gap-[10px] justify-center mt-[100px] max-[1305px]:w-[1350px]">
+  <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girlPhoneInHand.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
+    <div className="m-[30px] gap-5">
+      <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
+        <b>Level Up Ուսանողական</b>
+      </h1>
+      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+        Ուսանո՞ղ եք։ Միացե՛ք Level Up Ուսանողական <br />
+        առաջարկին և ստացեք մինչև 3 անգամ ավելի <br />
+        շատ ինտերնետ 2 տարի ժամկետով։
+      </p>
+      <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[150px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
+        Մանրամասն
+      </button>
+    </div>
+  </div>
+  <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/unityInPhone.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
+    <div className="m-[30px] gap-5">
+      <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
+        <b>Էքստրա 3 ԳԲ փաթեթ</b>
+      </h1>
+      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+        Էքստրա 3 ԳԲ փաթեթ Level Up-ի և Unity-ի <br /> համար։
+      </p>
+      <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[175px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
+        Մանրամասն
+      </button>
+    </div>
+  </div>
+  <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/camerMan.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
+    <div className="m-[30px] gap-5">
+      <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
+        <b>uWelcome</b>
+      </h1>
+      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+        Հատուկ առաջարկ զբոսաշրջիկների համար՝ <br /> անսահմանափակ ինտերնետ 2500
+        ֏/15 օր։
+      </p>
+      <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[180px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
+        Մանրամասն
+      </button>
+    </div>
+  </div>
+  <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girl.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
+    <div className="m-[30px] gap-5">
+      <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
+        <b>uՊարզ</b>
+      </h1>
+      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+        Լավագույն սակագնային պլանը բոլոր ցանցերի <br />
+        բաժանորդներին նույն սակագնով զանգելու <br />
+        համար։ Խոսեք տեղական բոլոր ցանցերում ում <br />
+        հետ և երբ ուզում եք միևնույն` 25 դրամ/րոպե <br />
+        սակագնով։
+      </p>
+      <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[100px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
+        Մանրամասն
+      </button>
+    </div>
+  </div>
+  <div className="flex border border-black w-[677px] h-[400px] rounded-[20px] bg-[url('../public/packages.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
+    <div className="m-[30px] gap-5">
+      <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
+        <b>
+          Ինտերնետ փաթեթներ <br />
+          բոլորի համար
+        </b>
+      </h1>
+      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+        Ընտրեք ձեր նախընտրած ինտերնետ փաթեթը <br />
+        և մնացեք կապի մեջ։ Հատուկ առաջարկի <br />
+        շրջանակներում Ucom հավելվածով փաթեթն <br />
+        ակտիվացնելու դեպքում կստանաք կրկնակի <br />
+        ծավալով ինտերնետ նույն վճարի դիմաց։
+      </p>
+      <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[70px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
+        Մանրամասն
+      </button>
+    </div>
+  </div>
+</div>; */
+}
+
+const InfoCard = ({
+  title,
+  description,
+  bgImage,
+  btnMargin,
+  customWidth = "w-[647px]",
+}) => {
+  return (
+    <div
+      className={`flex border border-black ${customWidth} h-[400px] rounded-[20px] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom`}
+      style={{
+        backgroundImage: `url(${bgImage})`,
+        backgroundSize: "50%",
+      }}
+    >
+      <div className="m-[30px] gap-5">
+        <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
+          <b>{title}</b>
+        </h1>
+        <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+          {description}
+        </p>
+        <button
+          className={`p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px] ${btnMargin}`}
+        >
+          Մանրամասն
+        </button>
+      </div>
+    </div>
+  );
+};
 function PhoneConnectionMain() {
   return (
     <>
@@ -251,89 +366,75 @@ function PhoneConnectionMain() {
           </div>
         </div>
       </div>
-
       <div className="flex flex-wrap gap-[10px] justify-center mt-[100px] max-[1305px]:w-[1350px]">
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girlPhoneInHand.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-          <div className="m-[30px] gap-5">
-            <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
-              <b>Level Up Ուսանողական</b>
-            </h1>
-            <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
-              Ուսանո՞ղ եք։ Միացե՛ք Level Up Ուսանողական <br />
-              առաջարկին և ստացեք մինչև 3 անգամ ավելի <br />
-              շատ ինտերնետ 2 տարի ժամկետով։
-            </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[150px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-              Մանրամասն
-            </button>
-          </div>
-        </div>
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/unityInPhone.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-          <div className="m-[30px] gap-5">
-            <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
-              <b>Էքստրա 3 ԳԲ փաթեթ</b>
-            </h1>
-            <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+        <InfoCard
+          title="Level Up Ուսանողական"
+          description={
+            <>
+              Ուսանո՞ղ եք։ Միացե՛ք Level Up Ուսանողական <br /> առաջարկին և
+              ստացեք մինչև 3 անգամ ավելի <br /> շատ ինտերնետ 2 տարի ժամկետով։
+            </>
+          }
+          bgImage="../public/girlPhoneInHand.png"
+          btnMargin="mt-[150px]"
+        />
+
+        <InfoCard
+          title="Էքստրա 3 ԳԲ փաթեթ"
+          description={
+            <>
               Էքստրա 3 ԳԲ փաթեթ Level Up-ի և Unity-ի <br /> համար։
-            </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[175px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-              Մանրամասն
-            </button>
-          </div>
-        </div>
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/camerMan.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-          <div className="m-[30px] gap-5">
-            <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
-              <b>uWelcome</b>
-            </h1>
-            <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
+            </>
+          }
+          bgImage="../public/unityInPhone.png"
+          btnMargin="mt-[175px]"
+        />
+
+        <InfoCard
+          title="uWelcome"
+          description={
+            <>
               Հատուկ առաջարկ զբոսաշրջիկների համար՝ <br /> անսահմանափակ ինտերնետ
               2500 ֏/15 օր։
-            </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[180px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-              Մանրամասն
-            </button>
-          </div>
-        </div>
-        <div className="flex border border-black w-[647px] h-[400px] rounded-[20px] bg-[url('../public/girl.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-          <div className="m-[30px] gap-5">
-            <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
-              <b>uՊարզ</b>
-            </h1>
-            <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
-              Լավագույն սակագնային պլանը բոլոր ցանցերի <br />
-              բաժանորդներին նույն սակագնով զանգելու <br />
-              համար։ Խոսեք տեղական բոլոր ցանցերում ում <br />
-              հետ և երբ ուզում եք միևնույն` 25 դրամ/րոպե <br />
-              սակագնով։
-            </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[100px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-              Մանրամասն
-            </button>
-          </div>
-        </div>
-        <div className="flex border border-black w-[677px] h-[400px] rounded-[20px] bg-[url('../public/packages.png')] bg-[length:50%] bg-no-repeat bg-right max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-          <div className="m-[30px] gap-5">
-            <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px]">
-              <b>
-                Ինտերնետ փաթեթներ <br />
-                բոլորի համար
-              </b>
-            </h1>
-            <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-xl">
-              Ընտրեք ձեր նախընտրած ինտերնետ փաթեթը <br />
-              և մնացեք կապի մեջ։ Հատուկ առաջարկի <br />
-              շրջանակներում Ucom հավելվածով փաթեթն <br />
-              ակտիվացնելու դեպքում կստանաք կրկնակի <br />
-              ծավալով ինտերնետ նույն վճարի դիմաց։
-            </p>
-            <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[70px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-              Մանրամասն
-            </button>
-          </div>
-        </div>
-      </div>
+            </>
+          }
+          bgImage="../public/camerMan.png"
+          btnMargin="mt-[180px]"
+        />
 
+        <InfoCard
+          title="uՊարզ"
+          description={
+            <>
+              Լավագույն սակագնային պլանը բոլոր ցանցերի <br /> բաժանորդներին
+              նույն սակագնով զանգելու <br /> համար։ Խոսեք տեղական բոլոր
+              ցանցերում ում <br /> հետ և երբ ուզում եք միևնույն` 25 դրամ/րոպե{" "}
+              <br /> սակագնով։
+            </>
+          }
+          bgImage="../public/girl.png"
+          btnMargin="mt-[100px]"
+        />
+
+        <InfoCard
+          title={
+            <>
+              Ինտերնետ փաթեթներ <br /> բոլորի համար
+            </>
+          }
+          description={
+            <>
+              Ընտրեք ձեր նախընտրած ինտերնետ փաթեթը <br /> և մնացեք կապի մեջ։
+              Հատուկ առաջարկի <br /> շրջանակներում Ucom հավելվածով փաթեթն <br />{" "}
+              ակտիվացնելու դեպքում կստանաք կրկնակի <br /> ծավալով ինտերնետ նույն
+              վճարի դիմաց։
+            </>
+          }
+          bgImage="../public/packages.png"
+          btnMargin="mt-[70px]"
+          customWidth="w-[677px]"
+        />
+      </div>
       <div className="flex m-[50px] justify-evenly mx-10 my-10">
         <div>
           <img

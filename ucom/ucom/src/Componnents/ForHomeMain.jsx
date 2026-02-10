@@ -1,3 +1,28 @@
+const OfferCard = ({ title, description, imgSrc, imgAlt, imgClassCustom }) => {
+  return (
+    <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px] max-[1214px]:flex-col">
+      <div className="m-[30px] gap-5">
+        <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
+          <b>{title}</b>
+        </h1>
+        <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[10px]">
+          {description}
+        </p>
+        <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
+          Մանրամասն
+        </button>
+      </div>
+      <div>
+        <img
+          className={`w-[290px] h-[310px] overflow-hidden mt-[50px] transition-transform duration-500 ease-in-out hover:scale-110 object-cover ${imgClassCustom}`}
+          src={imgSrc}
+          alt={imgAlt}
+        />
+      </div>
+    </div>
+  );
+};
+
 function ForHomeMain() {
   return (
     <>
@@ -309,111 +334,74 @@ function ForHomeMain() {
           </p>
         </div>
         <div className="flex flex-wrap gap-[1px] justify-center mt-[100px] px-4 max-[1290px]:gap-[30px] w-[1350px]">
-          <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px] max-[1214px]:flex-col">
-            <div className="m-[30px] gap-5">
-              <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
-                <b>
-                  Unity ամանորյա <br /> առաջարկ
-                </b>
-              </h1>
-              <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[10px]">
-                Ամանորյա տոներին ընդառաջ, 08․12․2025 - 31․ <br />
-                01․2026 ժամանակահատվածում Unity <br />
-                սակագնային պլանին 12 ամսով <br />
-                բաժանորդագրվողները կարող են զեղչված <br />
-                արժեքով ձեռք բերելսմարթֆոն և <br />
-                հեռուստացույց։
-              </p>
-              <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                Մանրամասն
-              </button>
-            </div>
-            <div>
-              <img
-                className="w-[290px] h-[310px] overflow-hidden mt-[50px] transition-transform duration-500 ease-in-out hover:scale-110 object-cover max-[1214px]:ml-[350px]"
-                src="public/new-year-unity.png"
-                alt=""
-              />
-            </div>
-          </div>
+          <OfferCard
+            title={
+              <>
+                Unity ամանորյա <br /> առաջարկ
+              </>
+            }
+            description={
+              <>
+                Ամանորյա տոներին ընդառաջ, 08․12․2025 - 31․ <br /> 01․2026
+                ժամանակահատվածում Unity <br /> սակագնային պլանին 12 ամսով <br />{" "}
+                բաժանորդագրվողները կարող են զեղչված <br /> արժեքով ձեռք
+                բերելսմարթֆոն և <br /> հեռուստացույց։
+              </>
+            }
+            imgSrc="public/new-year-unity.png"
+            imgAlt="New Year Offer"
+            imgClassCustom="max-[1214px]:ml-[350px]"
+          />
 
-          <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px] max-[1214px]:flex-col">
-            <div className="m-[30px] gap-5">
-              <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
-                <b>
-                  Հատուկ առաջարկ <br /> մարզերի համար
-                </b>
-              </h1>
-              <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[10px]">
+          <OfferCard
+            title={
+              <>
+                Հատուկ առաջարկ <br /> մարզերի համար
+              </>
+            }
+            description={
+              <>
                 Մինչև 31/12/2025 Գորիս, Գավառ, Իջևան, Սևան, <br /> Արտաշատ, Նոր
                 Հաճն, Բյուրեղավան, <br /> Աշտարակ քաղաքների և Ջրվեժ գյուղի{" "}
                 <br /> բաժանորդները, բաժանորդագրվելով Unity <br /> մարզային
-                փաթեթներին 12 ամսով, կօգտվեն <br />
-                փաթեթից 3 ամիս անվճար։
-              </p>
-              <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                Մանրամասն
-              </button>
-            </div>
-            <div>
-              <img
-                className="w-[290px] h-[310px] overflow-hidden mt-[50px] transition-transform duration-500 ease-in-out hover:scale-110 object-cover max-[1214px]:ml-[320px]"
-                src="public/unityPack.png"
-                alt=""
-              />
-            </div>
-          </div>
+                փաթեթներին 12 ամսով, կօգտվեն <br /> փաթեթից 3 ամիս անվճար։
+              </>
+            }
+            imgSrc="public/unityPack.png"
+            imgAlt="Region Offer"
+            imgClassCustom="max-[1214px]:ml-[320px]"
+          />
 
-          <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px] max-[1214px]:flex-col">
-            <div className="m-[30px] gap-5">
-              <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
-                <b>Unity ընկեր</b>
-              </h1>
-              <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[10px]">
-                Unity-ի փաթեթի բաժանո՞րդ ես: Հրավիրիր <br />
-                ընկերներիդ, ընտանիքիդ անդամներին կամ <br />
-                գործընկերներիդ, և ձեզնից յուրաքանչյուրը <br />
-                կստանա 10 000 դրամ իր Unity հաշվին։
-              </p>
-              <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                Մանրամասն
-              </button>
-            </div>
-            <div>
-              <img
-                className="w-[290px] h-[310px] overflow-hidden mt-[50px] transition-transform duration-500 ease-in-out hover:scale-110 object-cover max-[1214px]:ml-[327px]"
-                src="public/hand2.png"
-                alt=""
-              />
-            </div>
-          </div>
+          <OfferCard
+            title="Unity ընկեր"
+            description={
+              <>
+                Unity-ի փաթեթի բաժանո՞րդ ես: Հրավիրիր <br /> ընկերներիդ,
+                ընտանիքիդ անդամներին կամ <br /> գործընկերներիդ, և ձեզնից
+                յուրաքանչյուրը <br /> կստանա 10 000 դրամ իր Unity հաշվին։
+              </>
+            }
+            imgSrc="public/hand2.png"
+            imgAlt="Unity Friend"
+            imgClassCustom="max-[1214px]:ml-[327px]"
+          />
 
-          <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px] max-[1214px]:flex-col">
-            <div className="m-[30px] gap-5">
-              <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
-                <b>Premium Wi-Fi+</b>
-              </h1>
-              <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[10px]">
+          <OfferCard
+            title="Premium Wi-Fi+"
+            description={
+              <>
                 Եթե արդեն օգտվում եք Ucom-ի ֆիքսված <br /> ինտերնետ
                 ծառայությունից և ցանկանում եք <br /> տան բոլոր անկյուններում
                 ունենալ Wi-Fi-ի <br /> ավելի մեծ թողունակություն և
                 հասանելիության, <br /> ապա ակտիվացրեք նոր Premium Wi-Fi+ <br />{" "}
                 ծառայությունը:
-              </p>
-              <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                Մանրամասն
-              </button>
-            </div>
-            <div>
-              <img
-                className="w-[290px] h-[310px] overflow-hidden mt-[50px] transition-transform duration-500 ease-in-out hover:scale-110 object-cover max-[1214px]:ml-[350px]"
-                src="public/smart-uplay.png"
-                alt=""
-              />
-            </div>
-          </div>
+              </>
+            }
+            imgSrc="public/smart-uplay.png"
+            imgAlt="Premium Wi-Fi"
+            imgClassCustom="max-[1214px]:ml-[350px]"
+          />
         </div>
-
         <div className="flex justify-between mt-[100px] px-4 items-center flex-wrap gap-8 max-[1295px]:w-[1350px]">
           <div>
             <img

@@ -1,3 +1,51 @@
+const FeatureItem = ({ imgSrc, title, description }) => {
+  return (
+    <div className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px]">
+      <img
+        className="w-[225px] h-[225px] max-[1250px]:w-[200px] max-[1250px]:h-[200px]"
+        src={imgSrc}
+        alt={title}
+      />
+      <h2 className="text-[white]">
+        <b className="font-[bold] max-[1250px]:text-[20px] uppercase">
+          {title}
+        </b>
+      </h2>
+      <p className="text-[white] text-[20px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-center">
+        <b className="font-[bold] max-[1250px]:text-[16px]">{description}</b>
+      </p>
+    </div>
+  );
+};
+
+const phones = [
+  {
+    id: 1,
+    name: "Iphone 17 Pro",
+    price: "612,900 ֏",
+    img: "public/iphone-17.png",
+  },
+  {
+    id: 2,
+    name: "Honor 400 Lite 5G",
+    price: "109,900 ֏",
+    img: "public/Honor.png",
+  },
+  {
+    id: 3,
+    name: "Samsung Galaxy S24 5G",
+    price: "296,900 ֏",
+    img: "public/S24.png",
+  },
+  {
+    id: 4,
+    name: "Motorola Moto G35",
+    price: "55,000 ֏",
+    img: "public/Motorola.png",
+    hideOnMobile: true,
+  },
+];
+
 function FiveGMain() {
   return (
     <>
@@ -36,55 +84,32 @@ function FiveGMain() {
 
         <div className="flex justify-center p-[30px]">
           <div className="flex justify-between items-center bg-[radial-gradient(38.29%_92.09%_at_50%_50%,#003d31,#003a2f_28%,#003228_43%,#00241d_56%,#00110d_67%,#000000_74%)] w-full h-[688px]">
-            <div className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px]">
-              <img
-                className="w-[225px] h-[225px] max-[1250px]:w-[200px] h-[200px]"
-                src="public/racket.png"
-                alt=""
-              />
-              <h2 className="text-[white]">
-                <b className="font-[bold] max-[1250px]:text-[20px]">ԱՎԵԼԻ ԱՐԱԳ</b>
-              </h2>
-              <p className="text-[white] text-[20px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-center">
-                <b className="font-[bold] max-[1250px]:text-[16px]">Մինչև 3x ավելի արագ, քան 4G-ն</b>
-              </p>
-            </div>
+            <FeatureItem
+              imgSrc="public/racket.png"
+              title="ԱՎԵԼԻ ԱՐԱԳ"
+              description="Մինչև 3x ավելի արագ, քան 4G-ն"
+            />
 
-            <div className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px]">
-              <img
-                className="w-[225px] h-[225px] max-[1250px]:w-[200px] h-[200px]"
-                src="public/star2.png"
-                alt=""
-              />
-              <h2 className="text-[white]">
-                <b className="font-[bold] max-[1250px]:text-[20px]">ԱՎԵԼԻ ՀԶՈՐ</b>
-              </h2>
-              <p className="text-[white] text-[20px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-center">
-                <b className="font-[bold] max-[1250px]:text-[16px]">
-                  Հուսալի կապ, նույնիսկ երբ բոլորը
-                  <br />
-                  միաժամանակ առցանց են
-                </b>
-              </p>
-            </div>
+            <FeatureItem
+              imgSrc="public/star2.png"
+              title="ԱՎԵԼԻ ՀԶՈՐ"
+              description={
+                <>
+                  Հուսալի կապ, նույնիսկ երբ բոլորը <br /> միաժամանակ առցանց են
+                </>
+              }
+            />
 
-            <div className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px]">
-              <img
-                className="w-[225px] h-[225px] max-[1250px]:w-[200px]"
-                src="public/layer.png"
-                alt=""
-              />
-              <h2 className="text-[white]">
-                <b className="font-[bold] max-[1250px]:text-[20px]">ՆՈՐԱՐԱՐ</b>
-              </h2>
-              <p className="text-[white] text-[20px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-center">
-                <b className="font-[bold] max-[1250px]:text-[16px]">
-                  Նորարար լուծումներ,
-                  <br /> հեղափոխական
-                  <br /> հնարավորություններ
-                </b>
-              </p>
-            </div>
+            <FeatureItem
+              imgSrc="public/layer.png"
+              title="ՆՈՐԱՐԱՐ"
+              description={
+                <>
+                  Նորարար լուծումներ, <br /> հեղափոխական <br />{" "}
+                  հնարավորություններ
+                </>
+              }
+            />
           </div>
         </div>
 
@@ -575,73 +600,29 @@ function FiveGMain() {
         </div>
 
         <div className="flex justify-between p-[30px] mt-[150px] max-[1280px]:justify-around">
-          <div className="flex flex-col justify-center items-center w-[250px] gap-[20px]">
-            <img
-              className="w-[150px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,1)] rounded-[20px]"
-              src="public/iphone-17.png"
-              alt=""
-            />
-            <h2 className="text-[white] font-['Segoe_UI',Tahoma,Geneva,Verdana,sans-serif] text-[22px]">
-              Iphone 17 Pro
-            </h2>
-            <p className="text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-              <b className="font-[bold] max-[1280px]:text-[25px]">612,900 ֏</b>
-            </p>
-            <button className="bg-[url('../public/btn_bg.png')] w-[200px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-              <b className="font-[bold]">Գնել</b>
-            </button>
-          </div>
-
-          <div className="flex flex-col justify-center items-center w-[250px] gap-[20px]">
-            <img
-              className="w-[150px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,1)] rounded-[20px]"
-              src="public/Honor.png"
-              alt=""
-            />
-            <h2 className="text-[white] font-['Segoe_UI',Tahoma,Geneva,Verdana,sans-serif] text-[22px]">
-              Honor 400 Lite 5G
-            </h2>
-            <p className="text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-              <b className="font-[bold] max-[1280px]:text-[25px]">109,900 ֏</b>
-            </p>
-            <button className="bg-[url('../public/btn_bg.png')] w-[200px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-              <b className="font-[bold]">Գնել</b>
-            </button>
-          </div>
-
-          <div className="flex flex-col justify-center items-center w-[250px] gap-[20px]">
-            <img
-              className="w-[150px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,1)] rounded-[20px]"
-              src="public/S24.png"
-              alt=""
-            />
-            <h2 className="text-[white] font-['Segoe_UI',Tahoma,Geneva,Verdana,sans-serif] text-[22px]">
-              Samsung Galaxy S24 5G
-            </h2>
-            <p className="text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-              <b className="font-[bold] max-[1280px]:text-[25px]">296,900 ֏</b>
-            </p>
-            <button className="bg-[url('../public/btn_bg.png')] w-[200px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-              <b className="font-[bold]">Գնել</b>
-            </button>
-          </div>
-
-          <div className="flex flex-col justify-center items-center w-[250px] gap-[20px] max-[1280px]:hidden">
-            <img
-              className="w-[150px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,1)] rounded-[20px]"
-              src="public/Motorola.png"
-              alt=""
-            />
-            <h2 className="text-[white] font-['Segoe_UI',Tahoma,Geneva,Verdana,sans-serif] text-[22px]">
-              Motorola Moto G35
-            </h2>
-            <p className="text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-              <b className="font-[bold]">55, 000 ֏</b>
-            </p>
-            <button className="bg-[url('../public/btn_bg.png')] w-[200px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-              <b className="font-[bold]">Գնել</b>
-            </button>
-          </div>
+          {phones.map((phone) => (
+            <div
+              key={phone.id}
+              className={`flex flex-col justify-center items-center w-[250px] gap-[20px] ${phone.hideOnMobile ? "max-[1280px]:hidden" : ""}`}
+            >
+              <img
+                className="w-[145px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,1)] rounded-[20px] object-contain"
+                src={phone.img}
+                alt={phone.name}
+              />
+              <h2 className="text-[white] font-sans text-[22px] text-center h-[60px] flex items-center">
+                {phone.name}
+              </h2>
+              <p className="text-[white] text-[20px]">
+                <b className="font-bold max-[1280px]:text-[25px]">
+                  {phone.price}
+                </b>
+              </p>
+              <button className="bg-[url('../public/btn_bg.png')] bg-cover w-[200px] h-[46px] border-none rounded-[10px] text-[white] font-bold hover:scale-105 transition-transform">
+                Գնել
+              </button>
+            </div>
+          ))}
         </div>
 
         <div className="flex justify-between bg-[url('../public/transfer_bg.webp')] bg-cover bg-[100%] w-full h-[670px]">

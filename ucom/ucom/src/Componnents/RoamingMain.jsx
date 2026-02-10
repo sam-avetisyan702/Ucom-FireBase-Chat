@@ -1,3 +1,49 @@
+const TravelCard = ({ title, description, bgImage, btnMargin }) => {
+  return (
+    <div
+      className="flex w-[647px] h-[400px] rounded-[20px] bg-no-repeat bg-right bg-white p-[5px] max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom"
+      style={{
+        backgroundImage: `url(${bgImage})`,
+        backgroundSize: "50%",
+      }}
+    >
+      <div className="m-[30px] gap-5">
+        <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-[25px]">
+          <b>{title}</b>
+        </h1>
+        <div className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-xl">
+          {description}
+        </div>
+        <button
+          className={`p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px] ${btnMargin}`}
+        >
+          Մանրամասն
+        </button>
+      </div>
+    </div>
+  );
+};
+
+const RoamingCard = ({ title, description, btnMargin, extraClasses = "" }) => {
+  return (
+    <div
+      className={`bg-[#f7f8f7] p-5 w-[318px] rounded-[20px] m-5 max-[1280px]:w-[400px] ${extraClasses}`}
+    >
+      <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] max-[1280px]:text-[28px]">
+        {title}
+      </h2>
+      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px]">
+        <b>{description}</b>
+      </p>
+      <button
+        className={`p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] ml-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 ${btnMargin}`}
+      >
+        <b>Ավելին</b>
+      </button>
+    </div>
+  );
+};
+
 function RoamingMain() {
   return (
     <>
@@ -78,155 +124,121 @@ function RoamingMain() {
               <b>Ucom ռոումինգ</b>
             </h1>
             <div className="flex flex-wrap justify-evenly mt-[50px] max-[1280px]:w-[1370px] max-[1160px]:ml-[100px]">
-              <div className="bg-[#f7f8f7] p-[10px] w-[318px] p-5 rounded-[20px] m-5 max-[1280px]:w-[400px]">
-                <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] max-[1280px]:text-[28px]">
-                  Ակտիվացում *121#
-                </h2>
-                <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px]">
-                  <b>
-                    Արտերկրում Ձեր Ucom <br />
-                    հեռախոսահամարից օգտվելու <br />
-                    համար մինչև Հայաստանից <br />
-                    մեկնելն ակտիվացրեք <br />
-                    ռոումինգ ծառայությունը: <br />
-                    Ռոումինգի ակտիվացումն <br />
+              <RoamingCard
+                title="Ակտիվացում *121#"
+                description={
+                  <>
+                    Արտերկրում Ձեր Ucom <br /> հեռախոսահամարից օգտվելու <br />{" "}
+                    համար մինչև Հայաստանից <br /> մեկնելն ակտիվացրեք <br />{" "}
+                    ռոումինգ ծառայությունը: <br /> Ռոումինգի ակտիվացումն <br />{" "}
                     անվճար է:
-                  </b>
-                </p>
-                <button className="p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mt-[100px] ml-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                  <b>Ավելին</b>
-                </button>
-              </div>
+                  </>
+                }
+                btnMargin="mt-[100px]"
+              />
 
-              <div className="bg-[#f7f8f7] p-[10px] w-[318px] p-5 rounded-[20px] m-5 max-[1280px]:w-[400px]">
-                <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] max-[1280px]:text-[28px]">
-                  Խորհուրդներ <br /> ռոումինգի համար
-                </h2>
-                <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px]">
-                  <b>
-                    Ucom ռոումինգի հետ միշտ <br />
-                    կապի մեջ եղեք Ձեր ընտանիքի <br />
-                    անդամների և ընկերների հետ <br />
-                    գործուղման և հանգստի <br />
-                    ժամանակ:
-                  </b>
-                </p>
-                <button className="p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mt-[95px] ml-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                  <b>Ավելին</b>
-                </button>
-              </div>
+              <RoamingCard
+                title={
+                  <>
+                    Խորհուրդներ <br /> ռոումինգի համար
+                  </>
+                }
+                description={
+                  <>
+                    Ucom ռոումինգի հետ միշտ <br /> կապի մեջ եղեք Ձեր ընտանիքի{" "}
+                    <br /> անդամների և ընկերների հետ <br /> գործուղման և հանգստի{" "}
+                    <br /> ժամանակ:
+                  </>
+                }
+                btnMargin="mt-[95px]"
+              />
 
-              <div className="bg-[#f7f8f7] p-[10px] w-[318px] p-5 rounded-[20px] m-5 max-[1280px]:w-[400px] max-[1170px]:hidden">
-                <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] max-[1280px]:text-[28px]">
-                  Այցելուների <br /> համար
-                </h2>
-                <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px]">
-                  <b>
-                    Նո՞ր եք ժամանել Հայաստան: <br />
-                    Ձեր բջջային հեռախոսը <br />
-                    միացնելուն պես Դուք <br />
-                    անմիջապես կմիանաք Ucom <br />
+              <RoamingCard
+                title={
+                  <>
+                    Այցելուների <br /> համար
+                  </>
+                }
+                description={
+                  <>
+                    Նո՞ր եք ժամանել Հայաստան: <br /> Ձեր բջջային հեռախոսը <br />{" "}
+                    միացնելուն պես Դուք <br /> անմիջապես կմիանաք Ucom <br />{" "}
                     ցանցին։
-                  </b>
-                </p>
-                <button className="p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mt-[115px] ml-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                  <b>Ավելին</b>
-                </button>
-              </div>
+                  </>
+                }
+                btnMargin="mt-[115px]"
+                extraClasses="max-[1170px]:hidden"
+              />
 
-              <div className="bg-[#f7f8f7] p-[10px] w-[318px] p-5 rounded-[20px] m-5 max-[1280px]:hidden">
-                <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px]">
-                  Ռոումինգ <br />
-                  ծառայություններ <br />
-                  օդում
-                </h2>
-                <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px]">
-                  <b>
-                    Շարունակե՜ք մնալ կապի մեջ
-                    <br />
-                    նույնիսկ թռիչքի ընթացքում։
-                    <br />
-                    Օգտագործեք AeroMobile
-                    <br />
-                    ռոումինգ ծառայություններն
-                    <br />
-                    ինքնաթիռում՝ պահպանելով
-                    <br />
-                    կապը ցանկացած
-                    <br />
-                    բարձրության վրա։
-                  </b>
-                </p>
-                <button className="p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mt-[40px] ml-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-                  <b>Ավելին</b>
-                </button>
-              </div>
+              <RoamingCard
+                title={
+                  <>
+                    Ռոումինգ <br /> ծառայություններ <br /> օդում
+                  </>
+                }
+                description={
+                  <>
+                    Շարունակե՜ք մնալ կապի մեջ <br /> նույնիսկ թռիչքի ընթացքում։{" "}
+                    <br /> Օգտագործեք AeroMobile <br /> ռոումինգ
+                    ծառայություններն <br /> ինքնաթիռում՝ պահպանելով <br /> կապը
+                    ցանկացած <br /> բարձրության վրա։
+                  </>
+                }
+                btnMargin="mt-[40px]"
+                extraClasses="max-[1280px]:hidden"
+              />
             </div>
-
             <div className="flex flex-wrap gap-5 justify-center mt-[100px] pb-10 max-[1305px]:w-[1350px] max-[1160px]:ml-[100px] max-[1100px]:ml-[150px]">
-              <div className="flex w-[647px] h-[400px] rounded-[20px] bg-[url('../public/cap.png')] bg-[length:50%] bg-no-repeat bg-right bg-white p-[5px] max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-                <div className="m-[30px] gap-5">
-                  <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-[25px]">
-                    <b>
-                      uTravel ինտերնետ
-                      <br /> փաթեթ
-                    </b>
-                  </h1>
-                  <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-xl">
-                    Ճանապարհն ուր էլ որ տանի, Ucom-ի հետ միշտ
-                    <br />
-                    կապի մեջ եք։ Վրաստան, ԱՄԷ, Եգիպտոս,
-                    <br />
-                    Իտալիա, Իսպանիա, Ավստրիա և մի շարք
-                    <br />
+              <TravelCard
+                title={
+                  <>
+                    uTravel ինտերնետ <br /> փաթեթ
+                  </>
+                }
+                description={
+                  <p>
+                    Ճանապարհն ուր էլ որ տանի, Ucom-ի հետ միշտ <br />
+                    կապի մեջ եք։ Վրաստան, ԱՄԷ, Եգիպտոս, <br />
+                    Իտալիա, Իսպանիա, Ավստրիա և մի շարք <br />
                     հայտնի ուղղություններ մեկնելիս ակտիվացրեք <br />
                     uTravel մատչելի ռոումինգ ինտերնետ <br />
                     փաթեթներից մեկը։
                   </p>
-                  <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[50px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-                    Մանրամասն
-                  </button>
-                </div>
-              </div>
-              <div className="flex w-[647px] h-[400px] rounded-[20px] bg-[url('../public/world.png')] bg-[length:50%] bg-no-repeat bg-right bg-white p-[5px] max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom">
-                <div className="m-[30px] gap-5">
-                  <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-[25px]">
-                    <b>
-                      Ինտերնետ
-                      <br /> ռոումինգում
-                      <br /> փաթեթներ
-                    </b>
-                  </h1>
-                  <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-xl">
-                    Եթե ցանկանում եք անընդմեջ կիսվել Ձեր
-                    <br />
-                    հանգստի գեղեցիկ դրվագներով, ակտիվացրե՛ք
-                    <br />
-                    Ինտերնետ ռոումինգում փաթեթներից որևէ
-                    <br />
+                }
+                bgImage="../public/cap.png"
+                btnMargin="mt-[50px]"
+              />
+
+              <TravelCard
+                title={
+                  <>
+                    Ինտերնետ <br /> ռոումինգում <br /> փաթեթներ
+                  </>
+                }
+                description={
+                  <p>
+                    Եթե ցանկանում եք անընդմեջ կիսվել Ձեր <br />
+                    հանգստի գեղեցիկ դրվագներով, ակտիվացրե՛ք <br />
+                    Ինտերնետ ռոումինգում փաթեթներից որևէ <br />
                     մեկը։
                   </p>
-                  <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[70px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-                    Մանրամասն
-                  </button>
-                </div>
-              </div>
-              <div className="flex w-[647px] h-[400px] rounded-[20px] bg-[url('../public/iphone.png')] bg-[length:50%] bg-no-repeat bg-right bg-white p-[5px] max-[1304px]:w-[550px]max-[1255px]:h-[500px] bg-right-bottom">
-                <div className="m-[30px] gap-5">
-                  <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-[25px]">
-                    <b>Չաթ ռոումինգում</b>
-                  </h1>
-                  <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] mx-5 my-5 text-xl">
-                    Եգիպտոս, Վրաստան, Հունաստան, ԱՄԷ,
-                    <br />
+                }
+                bgImage="../public/world.png"
+                btnMargin="mt-[70px]"
+              />
+
+              <TravelCard
+                title="Չաթ ռոումինգում"
+                description={
+                  <p>
+                    Եգիպտոս, Վրաստան, Հունաստան, ԱՄԷ, <br />
                     Կիպրոս, Իտալիա, Իսպանիա կամ նշված այլ <br />
                     ծովափնյա երկիր մեկնելիս մնացե՛ք կապի մեջ։
                   </p>
-                  <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] mt-[150px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 max-[1255px]:mt-[10px]">
-                    Մանրամասն
-                  </button>
-                </div>
-              </div>
+                }
+                bgImage="../public/iphone.png"
+                btnMargin="mt-[150px]"
+              />
             </div>
           </div>
         </div>

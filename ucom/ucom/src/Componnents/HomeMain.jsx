@@ -1,6 +1,23 @@
 import React from "react";
+const AdImageCard = ({ img, altText, extraClass }) => {
+  return (
+    <div className={`cardImg ${extraClass || ""}`}>
+      <img
+        src={img}
+        alt={altText}
+        className="w-[320px] h-[451px] rounded-[20px] shadow-md max-[1341px]:w-[300px] h-[421px]"
+      />
+    </div>
+  );
+};
 
 function HomeMain() {
+  const adImgData = [
+    { img: "/iphone17.webp" },
+    { img: "/honor.webp" },
+    { img: "/applewatch.webp" },
+    { img: "/star.webp" },
+  ];
   return (
     <>
       <div className="main">
@@ -17,33 +34,15 @@ function HomeMain() {
         </div>
         <div className="flex flex-col justify-center w-[1350px]">
           <div className="flex justify-evenly mt-[50px]">
-            <div className="cardImg max-[1250px]:hidden">
-              <img
-                src="/iphone17.webp"
-                alt="iPhone 17"
-                className="w-[320px] h-[451px] rounded-[20px] shadow-md max-[1341px]:w-[300px] h-[421px]"
-              />
-            </div>
-            <div className="cardImg max-[1106px]:hidden">
-              <img
-                src="/honor.webp"
-                alt="Honor"
-                className="w-[320px] h-[451px] rounded-[20px] shadow-md max-[1341px]:w-[300px] h-[421px]"
-              />
-            </div>
-            <div className="cardImg">
-              <img
-                src="/applewatch.webp"
-                alt="Apple Watch"
-                className="w-[320px] h-[451px] rounded-[20px]  shadow-md max-[1341px]:w-[300px] h-[421px]"
-              />
-            </div>
-            <div className="cardImg">
-              <img
-                src="/star.webp"
-                alt="Star"
-                className="w-[320px] h-[451px] rounded-[20px]  shadow-md"
-              />
+            <div className="flex justify-evenly mt-[50px]">
+              {adImgData.map((imgs) => (
+                <AdImageCard
+                  key={imgs.id}
+                  img={imgs.img}
+                  altText={imgs.alt}
+                  extraClass={imgs.class}
+                />
+              ))}
             </div>
           </div>
         </div>
