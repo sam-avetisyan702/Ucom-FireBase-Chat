@@ -18,6 +18,7 @@ function HomeMain() {
     { img: "/applewatch.webp" },
     { img: "/star.webp" },
   ];
+
   return (
     <>
       <div className="main">
@@ -457,7 +458,7 @@ function HomeMain() {
 
           <div className="flex justify-center items-center">
             <div className="flex justify-center mt-[100px]">
-              <div className="flex w-[657px] h-[236px] justify-between rounded-[20px] border-[none] m-[10px] max-[1190px]:h-[300px]">
+              <div className="flex w-[657px] h-[236px] justify-between rounded-[20px] transition-all duration-300 border-2 border-white m-[10px] hover:shadow-[0px_0px_5px_0px_rgba(0,0,0,0.2)] hover:border-[#7ce00b] max-[1190px]:h-[300px]">
                 <div className="flex flex-col justify-center ml-[40px]">
                   <h2 className="mb-[10px] text-[1.5em] font-bold">
                     Ընտանիքի համար
@@ -507,7 +508,7 @@ function HomeMain() {
             <p className="text-gray-500 mt-[20px] mr-[250px]">
               Դեկտեմբեր 26, 2025
             </p>
-            <p className="mt-[10px] max-w-[431px] ml-[30px]">
+            <p className="mt-[10px] max-w-[431px] ml-[20px]">
               Վերաբացվեց Ucom-ի վաճառքի և սպասարկման կենտրոնը Տիգրան Մեծի
               պողոտայում
             </p>

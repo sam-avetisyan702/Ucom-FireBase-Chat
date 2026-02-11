@@ -1,3 +1,5 @@
+import React, { useState } from 'react';
+
 const TravelCard = ({ title, description, bgImage, btnMargin }) => {
   return (
     <div
@@ -45,6 +47,10 @@ const RoamingCard = ({ title, description, btnMargin, extraClasses = "" }) => {
 };
 
 function RoamingMain() {
+  const [inputText, setText] = useState("");
+  const InputChange = (e) => {
+    setText(e.target.value);
+  };
   return (
     <>
       <div className="main flex flex-col items-center ">
@@ -70,6 +76,8 @@ function RoamingMain() {
                       type="text"
                       name=""
                       placeholder="Նշեք Երկիրը"
+                      value={inputText}
+                      onChange={InputChange}
                       className="w-[490px] h-[46px] border border-gray-300 rounded-[10px] text-lg p-[10px] m-[10px]"
                     />
                     <button className="w-[120px] h-[56px] mt-[3px] rounded-[10px] border-none bg-[#7ce00b] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[17px] transition-all duration-300 hover:bg-[#84f305] cursor-pointer">
