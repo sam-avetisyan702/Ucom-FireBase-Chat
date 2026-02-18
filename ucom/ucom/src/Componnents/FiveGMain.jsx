@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 const FeatureItem = ({ imgSrc, title, description }) => {
   return (
     <div className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px]">
@@ -45,6 +47,35 @@ const phones = [
     hideOnMobile: true,
   },
 ];
+
+const FAQ = ({ title, content, bgColor }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <div
+      className={`w-[1100px] ${bgColor} rounded-[10px] flex flex-col p-[10px] cursor-pointer transition-all duration-300`}
+      onClick={() => setIsOpen(!isOpen)}
+    >
+      <div className="flex justify-between items-center">
+        <div>
+          <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
+            <b className="font-[bold]">{title}</b>
+          </p>
+        </div>
+        <div>
+          <p className="text-[white] text-[30px] font-bold">
+            {isOpen ? "−" : "+"}
+          </p>
+        </div>
+      </div>
+      {isOpen && (
+        <div className="mt-[10px] text-white text-[16px] border-white/20 pt-4 className={`grid transition-all duration-500 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100 mt-[20px]' : 'grid-rows-[0fr] opacity-0'}`">
+          <p className="text-[white]">{content}</p>
+        </div>
+      )}
+    </div>
+  );
+};
 
 function FiveGMain() {
   return (
@@ -668,80 +699,36 @@ function FiveGMain() {
         </div>
 
         <div className="flex justify-center flex-col gap-[20px] items-center mt-[100px]">
-          <div className="w-[1100px] bg-[#57b179] rounded-[10px] p-[10px] flex justify-between">
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">Ի՞նչ է 5G ցանցը</b>
-              </p>
-            </div>
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">+</b>
-              </p>
-            </div>
-          </div>
+          <FAQ
+            title="Ի՞նչ է 5G ցանցը"
+            content={`5G-ն նոր սերնդի բջջային ցանց է, որը Ucom բաժանորդներին առաջարկում է աննախադեպ արագություն և հուսալիություն։ Այս նորարարական տեխնոլոգիան բացում է անսահման հնարավորություններ ինչպես բիզնեսների, այնպես էլ անհատ բաժանորդների համար ոչ միայն Հայաստանում, այլ նաև ամբողջ աշխարհում։
+5G-ն ապահովում է առավել բարդ և ինտերակտիվ լուծումներ, որոնք կարող են դառնալ թվային տեխնոլոգիաների զարգացման և նորարարության շարժիչ ուժը։`}
+            bgColor="bg-[#57b179]"
+          />
 
-          <div className="w-[1100px] bg-[linear-gradient(to_right,#0e352c,#2a6493)] rounded-[10px] flex justify-between p-[20px]">
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">
-                  Ո՞ր սմարթֆոններն ունեն 5G հնարավորություն։
-                </b>
-              </p>
-            </div>
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">+</b>
-              </p>
-            </div>
-          </div>
+          <FAQ
+            title="Ո՞ր սմարթֆոններն ունեն 5G հնարավորություն։"
+            content="5G ցանցին միանալու հնարավորություն ունեն iOS և Android (Samsung սմարթֆոնների դեպքում ՕՀ-ը պետք է լինի առնվազն Andriod 16) օպերացիոն համակարգերով աշխատող մի շարք սմարթֆոններ` բացառությամբ Google Pixel սմարթֆոնների։"
+            bgColor="bg-[linear-gradient(to_right,#0e352c,#2a6493)]"
+          />
 
-          <div className="w-[1100px] bg-[#57b179] rounded-[10px] flex justify-between p-[20px]">
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">
-                  Ո՞ր սակագնային պլանների բաժանորդները կարող են միանալ 5G
-                  ցանցին:
-                </b>
-              </p>
-            </div>
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">+</b>
-              </p>
-            </div>
-          </div>
+          <FAQ
+            title="Ո՞ր սակագնային պլանների բաժանորդները կարող են միանալ 5G ցանցին:"
+            content="5G կապից կարող են օգտվել Ucom-ի շարժական կապի կանխավճարային, հետվճարային և կորպորատիվ սակագնային պլանների բոլոր բաժանորդները (օրինակ՝ Level Up, Unity և այլն): 5G-ն շարժական ինտերնետի սակագնային պլանների բաժանորդներին դեռևս հասանելի չէ (uGo, uHome և այլն)։"
+            bgColor="bg-[#57b179]"
+          />
 
-          <div className="w-[1100px] bg-[linear-gradient(to_right,#0e352c,#2a6493)] rounded-[10px] flex justify-between p-[20px]">
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">
-                  Ո՞րն է 4G և 5G ցանցերի տարբերությունը։
-                </b>
-              </p>
-            </div>
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">+</b>
-              </p>
-            </div>
-          </div>
+          <FAQ
+            title="Ո՞րն է 4G և 5G ցանցերի տարբերությունը։"
+            content="Ի տարբերություն 4G-ի, 5G-ն ապահովում է կապի ավելի բարձր արագություն և կայունություն։"
+            bgColor="bg-[linear-gradient(to_right,#0e352c,#2a6493)]"
+          />
 
-          <div className="w-[1100px] bg-[#57b179] rounded-[10px] flex justify-between p-[20px]">
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">
-                  Անհրաժե՞շտ է արդյոք ունենալ հատուկ SIM քարտ 5G ցանցին միանալու
-                  համար։
-                </b>
-              </p>
-            </div>
-            <div>
-              <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-                <b className="font-[bold]">+</b>
-              </p>
-            </div>
-          </div>
+          <FAQ
+            title="Անհրաժե՞շտ է արդյոք ունենալ հատուկ SIM քարտ 5G ցանցին միանալու համար։"
+            content="5G ցանցին միանալու համար հատուկ SIM քարտ հարկավոր չէ։ Կարևորն այն է, որ սմարթֆոնն աջակցի 5G տեխնոլոգիային:"
+            bgColor="bg-[#57b179]"
+          />
         </div>
       </div>
     </>

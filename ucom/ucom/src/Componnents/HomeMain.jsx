@@ -1,4 +1,6 @@
 import React from "react";
+import { useState } from "react";
+
 const AdImageCard = ({ img, altText, extraClass }) => {
   return (
     <div className={`cardImg ${extraClass || ""}`}>
@@ -19,6 +21,16 @@ function HomeMain() {
     { img: "/star.webp" },
   ];
 
+  const [phone, setPhone] = useState("");
+  const [phoneError, setPhoneError] = useState("");
+  const handlePhoneChange = (e) => {
+    setPhone(e.target.value);
+    if (e.target.value.length < 8) {
+      setPhoneError("Հեռախոսահամարը պետք է պարունակի 8 նիշ");
+    } else {
+      setPhoneError("");
+    }
+  };
   return (
     <>
       <div className="main">
@@ -403,8 +415,13 @@ function HomeMain() {
                 <input
                   className="w-[300px] h-[50px] rounded-[20px] border border-[#d1d1d1] text-[20px] px-4"
                   placeholder="xx xxx xxx"
-                  type="text"
+                  type="number"
+                  value={phone}
+                  onChange={handlePhoneChange}
                 />
+                {phoneError && (
+                  <p className="text-red-500 text-[12px] mt-2 ml-4">{phoneError}</p>
+                )}
                 <div className="border border-[#7ce00b] flex justify-center w-[170px] p-[10px] rounded-[10px] items-center gap-2 cursor-pointer">
                   <i className="fa-solid fa-wallet"></i>
                   <p className="font-bold">Վճարել</p>
