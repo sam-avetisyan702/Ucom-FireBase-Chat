@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
+import { useGetDB } from "../hooks/useGetDB";
 
 const TravelCard = ({ title, description, bgImage, btnMargin }) => {
   return (
@@ -26,28 +27,11 @@ const TravelCard = ({ title, description, bgImage, btnMargin }) => {
   );
 };
 
-const RoamingCard = ({ title, description, btnMargin, extraClasses = "" }) => {
-  return (
-    <div
-      className={`bg-[#f7f8f7] p-5 w-[318px] rounded-[20px] m-5 max-[1280px]:w-[400px] ${extraClasses}`}
-    >
-      <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] max-[1280px]:text-[28px]">
-        {title}
-      </h2>
-      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px]">
-        <b>{description}</b>
-      </p>
-      <button
-        className={`p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] ml-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300 ${btnMargin}`}
-      >
-        <b>Ավելին</b>
-      </button>
-    </div>
-  );
-};
-
 function RoamingMain() {
   const [inputText, setText] = useState("");
+  const { data: roamingCards } = useGetDB("roamingCards");
+  const { data: roamingTypes } = useGetDB("roamingTypes");
+
   const InputChange = (e) => {
     setText(e.target.value);
   };
@@ -132,121 +116,63 @@ function RoamingMain() {
               <b>Ucom ռոումինգ</b>
             </h1>
             <div className="flex flex-wrap justify-evenly mt-[50px] max-[1280px]:w-[1370px] max-[1160px]:ml-[100px]">
-              <RoamingCard
-                title="Ակտիվացում *121#"
-                description={
-                  <>
-                    Արտերկրում Ձեր Ucom <br /> հեռախոսահամարից օգտվելու <br />{" "}
-                    համար մինչև Հայաստանից <br /> մեկնելն ակտիվացրեք <br />{" "}
-                    ռոումինգ ծառայությունը: <br /> Ռոումինգի ակտիվացումն <br />{" "}
-                    անվճար է:
-                  </>
-                }
-                btnMargin="mt-[100px]"
-              />
+              {roamingCards &&
+                roamingCards.map((card) => (
+                  <div
+                    key={card.id}
+                    className={`bg-[#f7f8f7] p-5 w-[318px] min-h-[400px] rounded-[20px] m-5 
+                     flex flex-col justify-between
+                     max-[1280px]:w-[400px] ${card.extraClasses}`}
+                  >
+                    <div>
+                      <h2 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[24px] max-[1280px]:text-[28px] leading-tight">
+                        {card.title}
+                      </h2>
+                      <p className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[19px] m-[10px] leading-snug">
+                        <b>{card.description}</b>
+                      </p>
+                    </div>
 
-              <RoamingCard
-                title={
-                  <>
-                    Խորհուրդներ <br /> ռոումինգի համար
-                  </>
-                }
-                description={
-                  <>
-                    Ucom ռոումինգի հետ միշտ <br /> կապի մեջ եղեք Ձեր ընտանիքի{" "}
-                    <br /> անդամների և ընկերների հետ <br /> գործուղման և հանգստի{" "}
-                    <br /> ժամանակ:
-                  </>
-                }
-                btnMargin="mt-[95px]"
-              />
-
-              <RoamingCard
-                title={
-                  <>
-                    Այցելուների <br /> համար
-                  </>
-                }
-                description={
-                  <>
-                    Նո՞ր եք ժամանել Հայաստան: <br /> Ձեր բջջային հեռախոսը <br />{" "}
-                    միացնելուն պես Դուք <br /> անմիջապես կմիանաք Ucom <br />{" "}
-                    ցանցին։
-                  </>
-                }
-                btnMargin="mt-[115px]"
-                extraClasses="max-[1170px]:hidden"
-              />
-
-              <RoamingCard
-                title={
-                  <>
-                    Ռոումինգ <br /> ծառայություններ <br /> օդում
-                  </>
-                }
-                description={
-                  <>
-                    Շարունակե՜ք մնալ կապի մեջ <br /> նույնիսկ թռիչքի ընթացքում։{" "}
-                    <br /> Օգտագործեք AeroMobile <br /> ռոումինգ
-                    ծառայություններն <br /> ինքնաթիռում՝ պահպանելով <br /> կապը
-                    ցանկացած <br /> բարձրության վրա։
-                  </>
-                }
-                btnMargin="mt-[40px]"
-                extraClasses="max-[1280px]:hidden"
-              />
+                    <button
+                      className={`p-[20px] px-5 rounded-[15px] border-2 border-[#7ce00b] bg-white 
+                       font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] ml-[10px] 
+                       cursor-pointer hover:bg-[#7ce00b] hover:text-white 
+                       transition-all duration-300 w-fit ${card.btnMargin}`}
+                    >
+                      <b>Ավելին</b>
+                    </button>
+                  </div>
+                ))}
             </div>
             <div className="flex flex-wrap gap-5 justify-center mt-[100px] pb-10 max-[1305px]:w-[1350px] max-[1160px]:ml-[100px] max-[1100px]:ml-[150px]">
-              <TravelCard
-                title={
-                  <>
-                    uTravel ինտերնետ <br /> փաթեթ
-                  </>
-                }
-                description={
-                  <p>
-                    Ճանապարհն ուր էլ որ տանի, Ucom-ի հետ միշտ <br />
-                    կապի մեջ եք։ Վրաստան, ԱՄԷ, Եգիպտոս, <br />
-                    Իտալիա, Իսպանիա, Ավստրիա և մի շարք <br />
-                    հայտնի ուղղություններ մեկնելիս ակտիվացրեք <br />
-                    uTravel մատչելի ռոումինգ ինտերնետ <br />
-                    փաթեթներից մեկը։
-                  </p>
-                }
-                bgImage="../public/cap.png"
-                btnMargin="mt-[50px]"
-              />
+              {roamingTypes &&
+                roamingTypes.map((card) => (
+                  <div
+                    key={card.id}
+                    className="flex flex-col justify-between w-[647px] h-[400px] rounded-[20px] bg-no-repeat bg-right bg-white p-[5px] max-[1304px]:w-[550px] max-[1255px]:h-[500px] bg-right-bottom border border-transparent hover:border-gray-200 transition-all shadow-sm"
+                    style={{
+                      backgroundImage: `url(${card.bgImage})`,
+                      backgroundSize: "50%",
+                    }}
+                  >
+                    <div className="m-[30px] flex flex-col gap-5 max-w-[60%]">
+                      <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[25px] leading-tight">
+                        <b>{card.title}</b>
+                      </h1>
+                      <div className="text-gray-500 font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-xl leading-relaxed">
+                        {card.description}
+                      </div>
+                    </div>
 
-              <TravelCard
-                title={
-                  <>
-                    Ինտերնետ <br /> ռոումինգում <br /> փաթեթներ
-                  </>
-                }
-                description={
-                  <p>
-                    Եթե ցանկանում եք անընդմեջ կիսվել Ձեր <br />
-                    հանգստի գեղեցիկ դրվագներով, ակտիվացրե՛ք <br />
-                    Ինտերնետ ռոումինգում փաթեթներից որևէ <br />
-                    մեկը։
-                  </p>
-                }
-                bgImage="../public/world.png"
-                btnMargin="mt-[70px]"
-              />
-
-              <TravelCard
-                title="Չաթ ռոումինգում"
-                description={
-                  <p>
-                    Եգիպտոս, Վրաստան, Հունաստան, ԱՄԷ, <br />
-                    Կիպրոս, Իտալիա, Իսպանիա կամ նշված այլ <br />
-                    ծովափնյա երկիր մեկնելիս մնացե՛ք կապի մեջ։
-                  </p>
-                }
-                bgImage="../public/iphone.png"
-                btnMargin="mt-[150px]"
-              />
+                    <div className="m-[30px]">
+                      <button
+                        className={`p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent cursor-pointer hover:bg-[#7ce00b] hover:text-white transition-all duration-300 max-[1255px]:mt-[10px] w-fit font-bold ${card.btnMargin}`}
+                      >
+                        Մանրամասն
+                      </button>
+                    </div>
+                  </div>
+                ))}
             </div>
           </div>
         </div>

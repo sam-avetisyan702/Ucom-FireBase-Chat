@@ -1,83 +1,48 @@
 import { useState } from "react";
+import { useGetDB } from "../hooks/useGetDB";
 
-const FeatureItem = ({ imgSrc, title, description }) => {
-  return (
-    <div className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px]">
-      <img
-        className="w-[225px] h-[225px] max-[1250px]:w-[200px] max-[1250px]:h-[200px]"
-        src={imgSrc}
-        alt={title}
-      />
-      <h2 className="text-[white]">
-        <b className="font-[bold] max-[1250px]:text-[20px] uppercase">
-          {title}
-        </b>
-      </h2>
-      <p className="text-[white] text-[20px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-center">
-        <b className="font-[bold] max-[1250px]:text-[16px]">{description}</b>
-      </p>
-    </div>
-  );
-};
-
-const phones = [
-  {
-    id: 1,
-    name: "Iphone 17 Pro",
-    price: "612,900 ֏",
-    img: "public/iphone-17.png",
-  },
-  {
-    id: 2,
-    name: "Honor 400 Lite 5G",
-    price: "109,900 ֏",
-    img: "public/Honor.png",
-  },
-  {
-    id: 3,
-    name: "Samsung Galaxy S24 5G",
-    price: "296,900 ֏",
-    img: "public/S24.png",
-  },
-  {
-    id: 4,
-    name: "Motorola Moto G35",
-    price: "55,000 ֏",
-    img: "public/Motorola.png",
-    hideOnMobile: true,
-  },
-];
-
-const FAQ = ({ title, content, bgColor }) => {
+const FAQItem = ({ title, content, bgColor }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <div
-      className={`w-[1100px] ${bgColor} rounded-[10px] flex flex-col p-[10px] cursor-pointer transition-all duration-300`}
+      className={`w-[1100px] max-[1150px]:w-[90%] ${bgColor} rounded-[10px] flex flex-col p-[20px] cursor-pointer transition-all duration-500 shadow-lg`}
       onClick={() => setIsOpen(!isOpen)}
     >
       <div className="flex justify-between items-center">
-        <div>
-          <p className="text-[white] text-[25px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif]">
-            <b className="font-[bold]">{title}</b>
-          </p>
-        </div>
-        <div>
-          <p className="text-[white] text-[30px] font-bold">
-            {isOpen ? "−" : "+"}
+        <p className="text-[white] text-[22px] md:text-[25px] font-['Franklin_Gothic_Medium',Arial,sans-serif] pr-4">
+          <b className="font-bold">{title}</b>
+        </p>
+        <span
+          className={`text-[white] text-[30px] font-bold transition-transform duration-300 ${isOpen ? "rotate-180" : "rotate-0"}`}
+        >
+          {isOpen ? "−" : "+"}
+        </span>
+      </div>
+
+      <div
+        className={`grid transition-all duration-500 ease-in-out ${
+          isOpen
+            ? "grid-rows-[1fr] opacity-100 mt-[20px]"
+            : "grid-rows-[0fr] opacity-0"
+        }`}
+      >
+        <div className="overflow-hidden">
+          <p className="text-[white] text-[18px] leading-relaxed border-t border-white/20 pt-4 whitespace-pre-line">
+            {content}
           </p>
         </div>
       </div>
-      {isOpen && (
-        <div className="mt-[10px] text-white text-[16px] border-white/20 pt-4 className={`grid transition-all duration-500 ease-in-out ${isOpen ? 'grid-rows-[1fr] opacity-100 mt-[20px]' : 'grid-rows-[0fr] opacity-0'}`">
-          <p className="text-[white]">{content}</p>
-        </div>
-      )}
     </div>
   );
 };
 
 function FiveGMain() {
+  const { data: featuresData } = useGetDB("featuresData");
+  const { data: fiveGCards } = useGetDB("fiveGCards");
+  const { data: phonesData } = useGetDB("phonesData");
+  const { data: faqCards } = useGetDB("faqCards");
+
   return (
     <>
       <div className="bg-[url('../public/greenandblackBG.webp')] mt-[20px] w-[100%] h-[8600px] max-[1285px]:w-[1315px]">
@@ -114,33 +79,32 @@ function FiveGMain() {
         </div>
 
         <div className="flex justify-center p-[30px]">
-          <div className="flex justify-between items-center bg-[radial-gradient(38.29%_92.09%_at_50%_50%,#003d31,#003a2f_28%,#003228_43%,#00241d_56%,#00110d_67%,#000000_74%)] w-full h-[688px]">
-            <FeatureItem
-              imgSrc="public/racket.png"
-              title="ԱՎԵԼԻ ԱՐԱԳ"
-              description="Մինչև 3x ավելի արագ, քան 4G-ն"
-            />
+          <div className="flex justify-between items-center bg-[radial-gradient(38.29%_92.09%_at_50%_50%,#003d31,#003a2f_28%,#003228_43%,#00241d_56%,#00110d_67%,#000000_74%)] w-full h-[688px] max-[1250px]:flex-col max-[1250px]:h-auto max-[1250px]:py-10">
+            {featuresData &&
+              featuresData.map((feature) => (
+                <div
+                  key={feature.id}
+                  className="flex flex-col justify-center items-center gap-[30px] w-[432px] h-[363px] max-[1250px]:w-full"
+                >
+                  <img
+                    className="w-[225px] h-[225px] max-[1250px]:w-[200px] max-[1250px]:h-[200px] object-contain"
+                    src={feature.imgSrc}
+                    alt={feature.title}
+                  />
 
-            <FeatureItem
-              imgSrc="public/star2.png"
-              title="ԱՎԵԼԻ ՀԶՈՐ"
-              description={
-                <>
-                  Հուսալի կապ, նույնիսկ երբ բոլորը <br /> միաժամանակ առցանց են
-                </>
-              }
-            />
+                  <h2 className="text-[white]">
+                    <b className="font-bold max-[1250px]:text-[20px] uppercase tracking-wider">
+                      {feature.title}
+                    </b>
+                  </h2>
 
-            <FeatureItem
-              imgSrc="public/layer.png"
-              title="ՆՈՐԱՐԱՐ"
-              description={
-                <>
-                  Նորարար լուծումներ, <br /> հեղափոխական <br />{" "}
-                  հնարավորություններ
-                </>
-              }
-            />
+                  <p className="text-[white] text-[20px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-center px-4">
+                    <b className="font-bold max-[1250px]:text-[16px] leading-snug">
+                      {feature.description}
+                    </b>
+                  </p>
+                </div>
+              ))}
           </div>
         </div>
 
@@ -191,426 +155,118 @@ function FiveGMain() {
           </button>
         </div>
 
-        <div className="flex justify-between p-[30px] mt-[50px] max-[1300px]:justify-around">
-          <div>
-            <div className="bg-[white] w-[310px] h-[600px] rounded-[45px_45px_20px_20px] max-[1280px]:w-[360px]">
-              <div className="bg-[url('../public/cardBg.webp')] bg-[length:100%] bg-no-repeat w-[310px] flex justify-between max-[1280px]:w-[362px]">
-                <img
-                  className="w-[120px] h-[73px] m-[10px] ml-[30px]"
-                  src="public/levelup-2500.svg"
-                  alt=""
-                />
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[395px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/phone.svg"
-                    alt=""
-                  />
+        <div className="flex justify-between p-[30px] mt-[50px] max-[1300px]:justify-around flex-wrap gap-y-10">
+          {fiveGCards &&
+            fiveGCards.map((card) => (
+              <div key={card.id} className={`${card.extraClasses}`}>
+                <div className="bg-[white] w-[310px] h-[600px] rounded-[45px_45px_20px_20px] max-[1280px]:w-[360px] shadow-lg">
+                  <div className="bg-[url('../public/cardBg.webp')] bg-[length:100%] bg-no-repeat w-[310px] flex justify-between max-[1280px]:w-[362px]">
+                    <img
+                      className="w-[120px] h-[73px] m-[10px] ml-[30px]"
+                      src={card.logo}
+                      alt="LevelUp"
+                    />
+                    {card.hasStar && (
+                      <img
+                        className="w-[60px] h-[60px] relative top-[20px] right-[30px]"
+                        src="public/smallStar.webp"
+                        alt="Star"
+                      />
+                    )}
+                  </div>
+                  <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] mx-auto max-[1280px]:w-[340px]">
+                    <div className="ml-[20px] mt-[40px]">
+                      <img
+                        className="w-[24px] h-[24px]"
+                        src="public/phone.svg"
+                        alt=""
+                      />
+                    </div>
+                    <div className="mt-[30px]">
+                      <p className="text-[20px] font-bold">
+                        <span className="text-[#44b75d] text-[25px]">
+                          {card.minutes}
+                        </span>{" "}
+                        րոպե
+                      </p>
+                      <img
+                        className="w-[84px] h-[24px]"
+                        src="public/flags.svg"
+                        alt=""
+                      />
+                    </div>
+                  </div>
+                  <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] mx-auto max-[1280px]:w-[340px]">
+                    <div className="ml-[20px] mt-[40px]">
+                      <img
+                        className="w-[24px] h-[24px]"
+                        src="public/planet.svg"
+                        alt=""
+                      />
+                    </div>
+                    <div className="mt-[30px]">
+                      <p className="text-[20px] font-bold">
+                        <span className="text-[#44b75d] text-[25px]">
+                          {card.internet}
+                        </span>{" "}
+                        {card.internet !== "Անսահմանափակ" && "ինտերնետ"}
+                      </p>
+                      {card.appsIcon && (
+                        <img
+                          className="w-[84px] h-[24px]"
+                          src={card.appsIcon}
+                          alt=""
+                        />
+                      )}
+                      <p className="text-[#6b7280] text-[13px]">
+                        {card.internet === "Անսահմանափակ"
+                          ? "ինտերնետ"
+                          : "Անվճար հավելվածներ"}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] mx-auto max-[1280px]:w-[340px]">
+                    <div className="ml-[20px] mt-[40px]">
+                      <img
+                        className="w-[24px] h-[24px]"
+                        src={
+                          card.roaming
+                            ? "public/roaming-prepaid.svg"
+                            : "public/uplayGreenLogo.svg"
+                        }
+                        alt=""
+                      />
+                    </div>
+                    <div className="mt-[30px]">
+                      <p className="text-[20px] font-bold">
+                        <span className="text-[#44b75d] text-[25px]">
+                          {card.roaming ? card.roaming : card.tvChannels}
+                        </span>{" "}
+                        {card.roaming ? "" : "Հեռուստալիք"}
+                      </p>
+                      <p className="text-[#6b7280] text-[13px]">
+                        {card.roaming ? "Ինտերնետ ռոումինգ" : "Uplay Հարթակում"}
+                      </p>
+                    </div>
+                  </div>
                 </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        1000
+                <div className="flex justify-between bg-[white] w-[310px] h-[130px] rounded-[20px] mt-[20px] max-[1280px]:w-[360px] shadow-md">
+                  <div className="text-center ml-[20px] mt-[20px]">
+                    <p className="text-[#2e676d] text-[20px] font-bold">
+                      <span className="text-[35px] text-black">
+                        {card.price}
                       </span>{" "}
-                      րոպե
-                    </b>
-                  </p>
-                  <img
-                    className="w-[84px] h-[24px]"
-                    src="public/flags.svg"
-                    alt=""
-                  />
+                      <br /> ֏/ամիս
+                    </p>
+                  </div>
+                  <div className="m-[30px]">
+                    <button className="bg-[url('../public/btn_bg.png')] w-[170px] h-[46px] rounded-[10px] text-[white] font-bold hover:brightness-110 transition-all">
+                      Միանալ
+                    </button>
+                  </div>
                 </div>
               </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/planet.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        20
-                      </span>{" "}
-                      ԳԲ ինտերնետ
-                    </b>
-                  </p>
-                  <img
-                    className="w-[84px] h-[24px]"
-                    src="public/apps.svg"
-                    alt=""
-                  />
-                  <p className="text-[#6b7280] text-[13px]">
-                    Անվճար հավելվածներ
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/uplayGreenLogo.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        33
-                      </span>{" "}
-                      Հեռուստալիք
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">Uplay Հարթակում</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex justify-between bg-[white] w-[310px] h-[130px] rounded-[20px] mt-[20px] max-[1280px]:w-[360px]">
-              <div className="text-center ml-[20px] mt-[20px]">
-                <p className="text-[#2e676d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-                  <b className="font-[bold]">
-                    <span className="text-[35px] text-[#000000]">2500</span>{" "}
-                    <br /> ֏/ամիս
-                  </b>
-                </p>
-              </div>
-              <div className="m-[30px]">
-                <button className="bg-[url('../public/btn_bg.png')] w-[170px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-                  <b className="font-[bold]">Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div className="bg-[white] w-[310px] h-[600px] rounded-[45px_45px_20px_20px] max-[1280px]:w-[360px]">
-              <div className="bg-[url('../public/cardBg.webp')] bg-[length:100%] bg-no-repeat w-[310px] flex justify-between max-[1280px]:w-[362px]">
-                <img
-                  className="w-[120px] h-[73px] m-[10px] ml-[30px]"
-                  src="public/levelup-3000.svg"
-                  alt=""
-                />
-                <img
-                  className="w-[60px] h-[60px] relative top-[20px] right-[30px]"
-                  src="public/smallStar.webp"
-                  alt=""
-                />
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/phone.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        1500
-                      </span>{" "}
-                      րոպե
-                    </b>
-                  </p>
-                  <img
-                    className="w-[84px] h-[24px]"
-                    src="public/flags.svg"
-                    alt=""
-                  />
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/planet.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        30
-                      </span>{" "}
-                      ԳԲ ինտերնետ
-                    </b>
-                  </p>
-                  <img
-                    className="w-[84px] h-[24px]"
-                    src="public/apps2.svg"
-                    alt=""
-                  />
-                  <p className="text-[#6b7280] text-[13px]">
-                    Անվճար հավելվածներ
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/uplayGreenLogo.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        33
-                      </span>{" "}
-                      Հեռուստալիք
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">Uplay Հարթակում</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex justify-between bg-[white] w-[310px] h-[130px] rounded-[20px] mt-[20px] max-[1280px]:w-[360px]">
-              <div className="text-center ml-[20px] mt-[20px]">
-                <p className="text-[#2e676d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-                  <b className="font-[bold]">
-                    <span className="text-[35px] text-[#000000]">3000</span>{" "}
-                    <br /> ֏/ամիս
-                  </b>
-                </p>
-              </div>
-              <div className="m-[30px]">
-                <button className="bg-[url('../public/btn_bg.png')] w-[170px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-                  <b className="font-[bold]">Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <div className="bg-[white] w-[310px] h-[600px] rounded-[45px_45px_20px_20px] max-[1280px]:w-[360px]">
-              <div className="bg-[url('../public/cardBg.webp')] bg-[length:100%] bg-no-repeat w-[310px] flex justify-between max-[1280px]:w-[362px]">
-                <img
-                  className="w-[120px] h-[73px] m-[10px] ml-[30px]"
-                  src="public/levelup-4000.svg"
-                  alt=""
-                />
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/phone.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        500
-                      </span>{" "}
-                      րոպե
-                    </b>
-                  </p>
-                  <img
-                    className="w-[84px] h-[24px]"
-                    src="public/flags.svg"
-                    alt=""
-                  />
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px]  max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/planet.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        Անսահմանափակ
-                      </span>
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">ինտերնետ</p>
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px] max-[1280px]:w-[340px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/uplayGreenLogo.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        33
-                      </span>{" "}
-                      Հեռուստալիք
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">Uplay Հարթակում</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex justify-between bg-[white] w-[310px] h-[130px] rounded-[20px] mt-[20px] max-[1280px]:w-[360px]">
-              <div className="text-center ml-[20px] mt-[20px]">
-                <p className="text-[#2e676d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-                  <b className="font-[bold]">
-                    <span className="text-[35px] text-[#000000]">4000</span>{" "}
-                    <br /> ֏/ամիս
-                  </b>
-                </p>
-              </div>
-              <div className="m-[30px]">
-                <button className="bg-[url('../public/btn_bg.png')] w-[170px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-                  <b className="font-[bold]">Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div className="max-[1300px]:hidden">
-            <div className="bg-[white] w-[310px] h-[600px] rounded-[45px_45px_20px_20px]">
-              <div className="bg-[url('../public/cardBg.webp')] bg-[length:100%] bg-no-repeat w-[310px] flex justify-between">
-                <img
-                  className="w-[120px] h-[73px] m-[10px] ml-[30px]"
-                  src="public/levelup-5000.svg"
-                  alt=""
-                />
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/phone.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        3000
-                      </span>{" "}
-                      րոպե
-                    </b>
-                  </p>
-                  <img
-                    className="w-[84px] h-[24px]"
-                    src="public/flags.svg"
-                    alt=""
-                  />
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/planet.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        Անսահմանափակ
-                      </span>
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">ինտերնետ</p>
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/uplayGreenLogo.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        33
-                      </span>{" "}
-                      Հեռուստալիք
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">Uplay Հարթակում</p>
-                </div>
-              </div>
-
-              <div className="flex gap-[10px] shadow-[0px_0px_10px_0px_rgba(199,199,199,1)] w-[295px] h-[110px] rounded-[20px] m-[10px]">
-                <div className="ml-[20px] mt-[40px]">
-                  <img
-                    className="w-[24px] h-[24px]"
-                    src="public/roaming-prepaid.svg"
-                    alt=""
-                  />
-                </div>
-                <div className="mt-[30px]">
-                  <p className="text-[20px]">
-                    <b className="font-[bold]">
-                      <span className="text-[#44b75d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[25px]">
-                        200
-                      </span>{" "}
-                      մբ
-                    </b>
-                  </p>
-                  <p className="text-[#6b7280] text-[13px]">
-                    Ինտերնետ ռոումինգ
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="flex justify-between bg-[white] w-[310px] h-[130px] rounded-[20px] mt-[20px]">
-              <div className="text-center ml-[20px] mt-[20px]">
-                <p className="text-[#2e676d] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[20px]">
-                  <b className="font-[bold]">
-                    <span className="text-[35px] text-[#000000]">5000</span>{" "}
-                    <br /> ֏/ամիս
-                  </b>
-                </p>
-              </div>
-              <div className="m-[30px]">
-                <button className="bg-[url('../public/btn_bg.png')] w-[170px] h-[46px] border-[none] rounded-[10px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] text-[white]">
-                  <b className="font-[bold]">Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
+            ))}
         </div>
 
         <div>
@@ -630,31 +286,43 @@ function FiveGMain() {
           </div>
         </div>
 
-        <div className="flex justify-between p-[30px] mt-[150px] max-[1280px]:justify-around">
-          {phones.map((phone) => (
-            <div
-              key={phone.id}
-              className={`flex flex-col justify-center items-center w-[250px] gap-[20px] ${phone.hideOnMobile ? "max-[1280px]:hidden" : ""}`}
-            >
-              <img
-                className="w-[145px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,1)] rounded-[20px] object-contain"
-                src={phone.img}
-                alt={phone.name}
-              />
-              <h2 className="text-[white] font-sans text-[22px] text-center h-[60px] flex items-center">
-                {phone.name}
-              </h2>
-              <p className="text-[white] text-[20px]">
-                <b className="font-bold max-[1280px]:text-[25px]">
-                  {phone.price}
-                </b>
-              </p>
-              <button className="bg-[url('../public/btn_bg.png')] bg-cover w-[200px] h-[46px] border-none rounded-[10px] text-[white] font-bold hover:scale-105 transition-transform">
-                Գնել
-              </button>
-            </div>
-          ))}
-        </div>
+        <section className="bg-black py-10">
+          {" "}
+          <div className="flex flex-wrap justify-between p-[30px] mt-[150px] gap-10 max-[1280px]:justify-around">
+            {phonesData &&
+              phonesData.map((phone) => (
+                <div
+                  key={phone.id}
+                  className={`flex flex-col justify-center items-center w-[250px] gap-[20px] transition-all duration-300
+                       ${phone.hideOnMobile ? "max-[1280px]:hidden" : ""}`}
+                >
+                  <div className="relative group">
+                    <img
+                      className="w-[145px] h-[300px] shadow-[0px_0px_100px_0px_rgba(255,255,255,0.2)] 
+                           rounded-[20px] object-contain transition-transform duration-500 group-hover:scale-110"
+                      src={phone.img}
+                      alt={phone.name}
+                    />
+                  </div>
+                  <h2 className="text-[white] font-sans text-[22px] text-center h-[60px] flex items-center font-medium">
+                    {phone.name}
+                  </h2>
+                  <p className="text-[white] text-[20px]">
+                    <b className="font-bold max-[1280px]:text-[25px]">
+                      {phone.price}
+                    </b>
+                  </p>
+                  <button
+                    className="bg-[url('../public/btn_bg.png')] bg-cover bg-center w-[200px] h-[46px] 
+                               border-none rounded-[10px] text-[white] font-bold 
+                               hover:brightness-125 active:scale-95 transition-all"
+                  >
+                    Գնել
+                  </button>
+                </div>
+              ))}
+          </div>
+        </section>
 
         <div className="flex justify-between bg-[url('../public/transfer_bg.webp')] bg-cover bg-[100%] w-full h-[670px]">
           <div className="flex flex-col justify-center m-[100px]">
@@ -698,39 +366,16 @@ function FiveGMain() {
           </div>
         </div>
 
-        <div className="flex justify-center flex-col gap-[20px] items-center mt-[100px]">
-          <FAQ
-            title="Ի՞նչ է 5G ցանցը"
-            content={`5G-ն նոր սերնդի բջջային ցանց է, որը Ucom բաժանորդներին առաջարկում է աննախադեպ արագություն և հուսալիություն։ Այս նորարարական տեխնոլոգիան բացում է անսահման հնարավորություններ ինչպես բիզնեսների, այնպես էլ անհատ բաժանորդների համար ոչ միայն Հայաստանում, այլ նաև ամբողջ աշխարհում։
-5G-ն ապահովում է առավել բարդ և ինտերակտիվ լուծումներ, որոնք կարող են դառնալ թվային տեխնոլոգիաների զարգացման և նորարարության շարժիչ ուժը։`}
-            bgColor="bg-[#57b179]"
-            className="grid transition-all duration-500 ease-in-out 
-  ${isOpen ? 'grid-rows-[1fr] opacity-100 mt-5' : 'grid-rows-[0fr] opacity-0'}"
-          />
-
-          <FAQ
-            title="Ո՞ր սմարթֆոններն ունեն 5G հնարավորություն։"
-            content="5G ցանցին միանալու հնարավորություն ունեն iOS և Android (Samsung սմարթֆոնների դեպքում ՕՀ-ը պետք է լինի առնվազն Andriod 16) օպերացիոն համակարգերով աշխատող մի շարք սմարթֆոններ` բացառությամբ Google Pixel սմարթֆոնների։"
-            bgColor="bg-[linear-gradient(to_right,#0e352c,#2a6493)]"
-          />
-
-          <FAQ
-            title="Ո՞ր սակագնային պլանների բաժանորդները կարող են միանալ 5G ցանցին:"
-            content="5G կապից կարող են օգտվել Ucom-ի շարժական կապի կանխավճարային, հետվճարային և կորպորատիվ սակագնային պլանների բոլոր բաժանորդները (օրինակ՝ Level Up, Unity և այլն): 5G-ն շարժական ինտերնետի սակագնային պլանների բաժանորդներին դեռևս հասանելի չէ (uGo, uHome և այլն)։"
-            bgColor="bg-[#57b179]"
-          />
-
-          <FAQ
-            title="Ո՞րն է 4G և 5G ցանցերի տարբերությունը։"
-            content="Ի տարբերություն 4G-ի, 5G-ն ապահովում է կապի ավելի բարձր արագություն և կայունություն։"
-            bgColor="bg-[linear-gradient(to_right,#0e352c,#2a6493)]"
-          />
-
-          <FAQ
-            title="Անհրաժե՞շտ է արդյոք ունենալ հատուկ SIM քարտ 5G ցանցին միանալու համար։"
-            content="5G ցանցին միանալու համար հատուկ SIM քարտ հարկավոր չէ։ Կարևորն այն է, որ սմարթֆոնն աջակցի 5G տեխնոլոգիային:"
-            bgColor="bg-[#57b179]"
-          />
+        <div className="flex justify-center flex-col gap-[20px] items-center mt-[100px] pb-20">
+          {faqCards &&
+            faqCards.map((item) => (
+              <FAQItem
+                key={item.id}
+                title={item.title}
+                content={item.content}
+                bgColor={item.bgColor}
+              />
+            ))}
         </div>
       </div>
     </>

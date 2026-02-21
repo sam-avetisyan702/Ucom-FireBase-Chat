@@ -15,6 +15,10 @@ function HomeMain() {
   };
 
   const { data: adImgData, loading, error } = useGetDB("adImgData");
+  const { data: levelUpData } = useGetDB("levelUpData");
+  const { data: subSteps } = useGetDB("subSteps");
+  const { data: ucomTypesData } = useGetDB("ucomTypesData");
+  const { data: newsData } = useGetDB("newsData");
 
   return (
     <>
@@ -46,248 +50,146 @@ function HomeMain() {
         </div>
         <div className="flex justify-center w-[1340px]">
           <div className="flex justify-evenly mt-[100px] max-[1246px]:ml-[30px]">
-            <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1263px]:hidden">
-              <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
-                Level Up+ 3000
-              </h2>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-earth-africa text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>30 ԳԲ</b>
-                  </span>{" "}
-                  ինտերնետ
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-mobile text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>1500</b>
-                  </span>{" "}
-                  րոպե
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-regular fa-comment text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>300</b>
-                  </span>{" "}
-                  SMS
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <img src="/uplay.png" alt="" className="w-[30px] h-[30px]" />
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>35</b>
-                  </span>{" "}
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#6dbd11]">Uplay հարթակում</span>
-                </p>
-              </div>
-              <div className="priceandButtonDiv mt-[155px]">
-                <div className="flex justify-between p-[10px]">
-                  <h1 className="text-[2em] font-bold">3 000֏</h1>
-                  <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
-                </div>
-                <div className="flex justify-center">
-                  <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
-                    <b>Միանալ</b>
-                  </button>
-                </div>
-              </div>
-            </div>
+            {levelUpData.map((el) => (
+              <div
+                key={el.id}
+                className="w-[331px] rounded-[20px] 
+                   transition-all duration-300 
+                   p-[10px] 
+                   hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)]
+                   flex flex-col"
+              >
+                <h2
+                  className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] 
+                       bg-[#6dbd11] rounded-t-[20px] 
+                       p-[30px] text-[white] flex items-center"
+                >
+                  {el.name}
+                </h2>
 
-            <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1252px]:w-[400px] max-[1106px]:hidden">
-              <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] flex items-center text-[white]">
-                Level Up+ 4000
-              </h2>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-earth-africa text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>Անսահմանափակ</b>
-                  </span>{" "}
-                  ինտերնետ
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-mobile text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>700</b>
-                  </span>{" "}
-                  րոպե
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-regular fa-comment text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>300</b>
-                  </span>{" "}
-                  SMS
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <img src="/uplay.png" alt="" className="w-[30px] h-[30px]" />
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>35</b>
-                  </span>{" "}
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#6dbd11]">Uplay հարթակում</span>
-                </p>
-              </div>
-              <div className="mt-[130px]">
-                <div className="flex justify-between p-[10px]">
-                  <h1 className="text-[2em] font-bold">4 000֏</h1>
-                  <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
-                </div>
-                <div className="flex justify-center">
-                  <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14] max-[1252px]:w-[400px]">
-                    <b>Միանալ</b>
-                  </button>
-                </div>
-              </div>
-            </div>
+                <div className="flex-grow">
+                  {el.features.internet && (
+                    <div className="flex gap-[10px] m-[10px] text-[20px]">
+                      <i className="fa-solid fa-earth-africa text-[#6dbd11]" />
+                      <p className="text-gray-500">
+                        <span className="text-black">
+                          <b>
+                            {el.features.internet.type === "unlimited"
+                              ? "Անսահմանափակ"
+                              : `${el.features.internet.amount} ${el.features.internet.unit}`}
+                          </b>
+                        </span>{" "}
+                        ինտերնետ
+                      </p>
+                    </div>
+                  )}
 
-            <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1252px]:w-[400px] max-[1208px]:w-[400px]">
-              <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-[white]">
-                Level Up+ 5000
-              </h2>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-earth-africa text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>Անսահմանափակ</b>
-                  </span>{" "}
-                  ինտերնետ
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-mobile text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>3000</b>
-                  </span>{" "}
-                  րոպե
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-regular fa-comment text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>1000</b>
-                  </span>{" "}
-                  SMS
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-wifi text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>200մբ</b>
-                  </span>{" "}
-                  ռոումինգում
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <img src="/uplay.png" alt="" className="w-[30px] h-[30px]" />
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>35</b>
-                  </span>{" "}
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#6dbd11]">Uplay հարթակում</span>
-                </p>
-              </div>
-              <div className="relative bottom-[25px]">
-                <div className="mt-[120px]">
+                  {el.features.minutes && (
+                    <div className="flex gap-[10px] m-[10px] text-[20px]">
+                      <i className="fa-solid fa-mobile text-[#6dbd11]" />
+                      <p className="text-gray-500">
+                        <span className="text-black">
+                          <b>{el.features.minutes}</b>
+                        </span>{" "}
+                        րոպե
+                      </p>
+                    </div>
+                  )}
+
+                  {el.features.sms && (
+                    <div className="flex gap-[10px] m-[10px] text-[20px]">
+                      <i className="fa-regular fa-comment text-[#6dbd11]" />
+                      <p className="text-gray-500">
+                        <span className="text-black">
+                          <b>{el.features.sms}</b>
+                        </span>{" "}
+                        SMS
+                      </p>
+                    </div>
+                  )}
+
+                  {el.features.roaming && (
+                    <div className="flex gap-[10px] m-[10px] text-[20px]">
+                      <i className="fa-solid fa-wifi text-[#6dbd11]" />
+                      <p className="text-gray-500">
+                        <span className="text-black">
+                          <b>
+                            {el.features.roaming.amount}
+                            {el.features.roaming.unit}
+                          </b>
+                        </span>{" "}
+                        ռոումինգում
+                      </p>
+                    </div>
+                  )}
+
+                  {el.features.homeInternet && (
+                    <div className="flex gap-[10px] m-[10px] text-[20px]">
+                      <i className="fa-regular fa-house text-[#6dbd11]" />
+                      <p className="text-gray-500">
+                        <span className="text-black">
+                          <b>
+                            {el.features.homeInternet.speed}{" "}
+                            {el.features.homeInternet.unit}
+                          </b>
+                        </span>{" "}
+                        տան ինտերնետ
+                      </p>
+                    </div>
+                  )}
+
+                  {el.features.tv && (
+                    <div className="flex gap-[10px] m-[10px] text-[20px]">
+                      <img
+                        src="/uplay.png"
+                        alt=""
+                        className="w-[30px] h-[30px]"
+                      />
+                      <p className="text-gray-500">
+                        <span className="text-black">
+                          <b>{el.features.tv.channels}+</b>
+                        </span>{" "}
+                        հեռուստաալիք՝ <br />
+                        <span className="text-[#6dbd11]">
+                          {el.features.tv.platform} հարթակում
+                        </span>
+                      </p>
+                    </div>
+                  )}
+
+                  {el.features.bonusDevices &&
+                    el.features.bonusDevices.map((device, index) => (
+                      <div
+                        key={index}
+                        className="flex gap-[10px] m-[10px] text-[20px]"
+                      >
+                        <i className="fa-solid fa-ticket text-[#6dbd11]" />
+                        <p className="text-gray-500">
+                          <span className="text-black">
+                            <b>Անվճար</b>
+                          </span>{" "}
+                          {device}
+                        </p>
+                      </div>
+                    ))}
+                </div>
+
+                <div className="mt-[30px]">
                   <div className="flex justify-between p-[10px]">
-                    <h1 className="text-[2em] font-bold">5 000֏</h1>
-
+                    <h1 className="text-[2em] font-bold">
+                      {el.price.toLocaleString()}֏
+                    </h1>
                     <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
                   </div>
+
                   <div className="flex justify-center">
-                    <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14] max-[1252px]:w-[400px] max-[1106px]:w-[400px]">
+                    <button className="w-[300px] h-[60px] text-[white] border-[none] rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14]">
                       <b>Միանալ</b>
                     </button>
                   </div>
                 </div>
               </div>
-            </div>
-
-            <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1208px]:w-[400px] max-[1252px]:w-[400px] max-[1106px]:w-[400px]">
-              <h2 className="h-[30px] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none p-[30px] text-[white] flex items-center text-[white]">
-                Level Up+ 12500
-              </h2>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-earth-africa text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>Super Wi-Fi սարք</b>
-                  </span>
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-regular fa-house text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>400 Մբ/վ</b>
-                  </span>{" "}
-                  տան ինտերնետ
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <img src="/uplay.png" alt="" className="w-[30px] h-[30px]" />
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>200+</b>
-                  </span>{" "}
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#6dbd11]">Uplay հարթակում</span>
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-ticket text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>Անվճար</b>
-                  </span>{" "}
-                  Premium WiFi Plus սարք, <br /> Smart TV box
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-regular fa-comment text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>1000</b>
-                  </span>{" "}
-                  SMS
-                </p>
-              </div>
-              <div className="flex gap-[10px] m-[10px] text-[20px]">
-                <i className="fa-solid fa-mobile text-[#6dbd11] text-[20px]"></i>
-                <p className="text-gray-500">
-                  <span className="text-black">
-                    <b>3000</b>
-                  </span>{" "}
-                  րոպե
-                </p>
-              </div>
-              <div className="flex justify-between p-[10px] mt-[30px]">
-                <h1 className="text-[2em] font-bold">12 500֏</h1>
-                <p className="mt-[15px] text-gray-500 font-bold">Ավելին</p>
-              </div>
-              <div className="flex justify-center">
-                <button className="w-[300px] h-[60px] text-[white] border-none rounded-[20px] bg-[#7ce00b] text-[18px] transition-all duration-300 hover:bg-[#91ff14] max-[1252px]:w-[400px] max-[1106px]:w-[400px]">
-                  <b>Միանալ</b>
-                </button>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
 
@@ -298,37 +200,29 @@ function HomeMain() {
         </div>
 
         <div className="flex justify-evenly mt-[40px] max-[1161px]:w-[1300px] justify-center">
-          <div className="flex justify-evenly gap-[20px] p-[8px] max-[1165px]:w-[1366px] justify-evenly">
-            <div className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] p-10 flex flex-col items-start bg-white shadow-sm max-[1170px]:w-[400px]">
-              <div className="text-[28px] ml-[20px] mt-[20px] rounded-[100%] bg-[#f2f2f2] w-[50px] h-[50px] flex items-center justify-center font-medium">
-                1
+          <div className="flex justify-evenly gap-[20px] p-[8px] max-[1165px]:w-[1366px]">
+            {subSteps.map((step) => (
+              <div
+                key={step.id}
+                className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] 
+                       p-10 flex flex-col items-start bg-white shadow-sm 
+                       max-[1170px]:w-[400px]"
+              >
+                <div
+                  className="text-[28px] ml-[20px] mt-[20px] 
+                            rounded-full bg-[#f2f2f2] 
+                            w-[50px] h-[50px] 
+                            flex items-center justify-center font-medium"
+                >
+                  {step.stepNumber}
+                </div>
+                <p className="mt-6 text-[20px] ml-[20px] leading-tight text-[#1a1a1a]">
+                  <span className={step.isBold ? "font-bold" : ""}>
+                    {step.description}
+                  </span>
+                </p>
               </div>
-              <p className="mt-6 text-[20px] leading-tight text-[#1a1a1a]">
-                <span className="m-[20px]">Լրացրեք դիմում հայտը</span>
-              </p>
-            </div>
-
-            <div className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] p-10 flex flex-col items-start bg-white shadow-sm max-[1170px]:w-[400px]">
-              <div className="text-[28px] ml-[20px] mt-[20px] rounded-full bg-[#f2f2f2] w-[50px] h-[50px] flex items-center justify-center font-medium">
-                2
-              </div>
-              <p className="mt-6 text-[20px] ml-[20px] leading-tight text-[#1a1a1a]">
-                <span className="font-bold">
-                  1 աշխատանքային օրվա ընթացքում Ձեր հեռախոսահամարը կտեղափոխվի
-                  Ucom ցանց
-                </span>
-              </p>
-            </div>
-            <div className="w-[431px] h-[266px] border border-gray-200 rounded-[20px] p-10 flex flex-col items-start bg-white shadow-sm max-[1170px]:w-[400px]">
-              <div className="text-[28px] ml-[20px] mt-[20px] rounded-full bg-[#f2f2f2] w-[50px] h-[50px] flex items-center justify-center font-medium">
-                3
-              </div>
-              <p className="mt-6 text-[20px] ml-[20px] leading-tight text-[#1a1a1a]">
-                <span className="font-bold">
-                  Տեղադրեք քարտը հեռախոսի մեջ և վայելեք շփումը
-                </span>
-              </p>
-            </div>
+            ))}
           </div>
         </div>
 
@@ -462,40 +356,32 @@ function HomeMain() {
 
           <div className="flex justify-center items-center">
             <div className="flex justify-center mt-[100px]">
-              <div className="flex w-[657px] h-[236px] justify-between rounded-[20px] transition-all duration-300 border-2 border-white m-[10px] hover:shadow-[0px_0px_5px_0px_rgba(0,0,0,0.2)] hover:border-[#7ce00b] max-[1190px]:h-[300px]">
-                <div className="flex flex-col justify-center ml-[40px]">
-                  <h2 className="mb-[10px] text-[1.5em] font-bold">
-                    Ընտանիքի համար
-                  </h2>
-                  <p className="text-gray-500 text-[13px]">
-                    Տան ինտերնետ, բջջային ծառայություններ և TV
-                  </p>
+              {ucomTypesData.map((card) => (
+                <div
+                  key={card.id}
+                  className="flex w-[657px] h-[236px] justify-between rounded-[20px] 
+                     transition-all duration-300 border-2 border-white m-[10px] 
+                     hover:shadow-[0px_0px_5px_0px_rgba(0,0,0,0.2)] 
+                     hover:border-[#7ce00b] max-[1190px]:h-[300px]"
+                >
+                  <div className="flex flex-col justify-center ml-[40px]">
+                    <h2 className="mb-[10px] text-[1.5em] font-bold">
+                      {card.title}
+                    </h2>
+                    <p className="text-gray-500 text-[13px]">
+                      {card.description}
+                    </p>
+                  </div>
+
+                  <div className="flex justify-end relative right-[-10px] bottom-[10px]">
+                    <img
+                      src={card.image}
+                      className="w-[327px] h-[232px] m-[10px] rounded-[20px] max-[1190px]:relative top-[65px]"
+                      alt={card.alt}
+                    />
+                  </div>
                 </div>
-                <div className="flex justify-end relative right-[-10px] bottom-[10px]">
-                  <img
-                    src="/house.png"
-                    className="w-[327px] h-[232px] m-[10px] rounded-[20px]  max-[1190px]:relative top-[65px]"
-                    alt="Ընտանիքի համար"
-                  />
-                </div>
-              </div>
-              <div className="flex w-[657px] h-[236px] justify-between rounded-[20px] transition-all duration-300 border-2 border-white m-[10px] hover:shadow-[0px_0px_5px_0px_rgba(0,0,0,0.2)] hover:border-[#7ce00b] max-[1190px]:h-[300px]">
-                <div className="flex flex-col justify-center ml-[40px]">
-                  <h2 className="mb-[10px] text-[1.5em] font-bold">
-                    Անհատների համար
-                  </h2>
-                  <p className="text-gray-500 text-[13px]">
-                    Փաթեթներ (ինտերնետ, զանգեր և SMS)
-                  </p>
-                </div>
-                <div className="flex justify-end relative right-[-10px] bottom-[10px]">
-                  <img
-                    src="/personal.png"
-                    className="w-[327px] h-[232px] m-[10px] rounded-[20px] max-[1190px]:relative top-[65px]"
-                    alt="Անհատների համար"
-                  />
-                </div>
-              </div>
+              ))}
             </div>
           </div>
         </div>
@@ -503,48 +389,22 @@ function HomeMain() {
         <h1 className="ml-[20px] text-[2em] font-bold mt-10">Նորություններ</h1>
 
         <div className="flex justify-center mt-[40px] mb-[10px] max-[1274px]:w-[1350px]">
-          <div className="newsCard flex flex-col justify-center items-center">
-            <img
-              src="/geo.webp"
-              alt=""
-              className="w-[431px] h-[288px] rounded-[20px] max-[1338px]:w-[400px]"
-            />
-            <p className="text-gray-500 mt-[20px] mr-[250px]">
-              Դեկտեմբեր 26, 2025
-            </p>
-            <p className="mt-[10px] max-w-[431px] ml-[20px]">
-              Վերաբացվեց Ucom-ի վաճառքի և սպասարկման կենտրոնը Տիգրան Մեծի
-              պողոտայում
-            </p>
-          </div>
-          <div className="newsCard flex flex-col justify-center items-center">
-            <img
-              src="/smart.webp"
-              alt=""
-              className="w-[431px] h-[288px] rounded-[20px] max-[1338px]:w-[400px] height-[300px]"
-            />
-            <p className="text-gray-500 mt-[20px] mr-[250px]">
-              Դեկտեմբեր 19, 2025
-            </p>
-            <p className="mt-[10px] max-w-[431px] ml-[30px]">
-              Ucom-ի աջակցությամբ «Արևորդի» ՀԿ-ն իրականացնում է «Խելացի
-              թռչնադիտարկում» կրթական ծրագիրը
-            </p>
-          </div>
-          <div className="newsCard flex flex-col justify-center items-center">
-            <img
-              src="/5G.webp"
-              alt=""
-              className="w-[431px] h-[288px] rounded-[20px] max-[1338px]:w-[400px]"
-            />
-            <p className="text-gray-500 mt-[20px] mr-[250px]">
-              Դեկտեմբեր 16, 2025
-            </p>
-            <p className="mt-[10px] max-w-[431px] ml-[30px]">
-              Ամենալայն 5G ծածկույթի ապահովում, Uplay հարթակի գործարկում,
-              Cerillion-ի ներդնում․ Ucom-ն ամփոփում է 2025 թվականը
-            </p>
-          </div>
+          {newsData.map((item) => (
+            <div
+              key={item.id}
+              className="newsCard flex flex-col justify-center items-center"
+            >
+              <img
+                src={item.image}
+                alt={item.title}
+                className="w-[431px] h-[288px] rounded-[20px] max-[1338px]:w-[400px]"
+              />
+
+              <p className="text-gray-500 mt-[20px] mr-[250px]">{item.date}</p>
+
+              <p className="mt-[10px] max-w-[431px] ml-[20px]">{item.title}</p>
+            </div>
+          ))}
         </div>
       </div>
     </>

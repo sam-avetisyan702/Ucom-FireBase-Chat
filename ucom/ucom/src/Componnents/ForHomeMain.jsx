@@ -1,29 +1,9 @@
-const OfferCard = ({ title, description, imgSrc, imgAlt, imgClassCustom }) => {
-  return (
-    <div className="flex border border-black w-[647px] rounded-[20px] mb-4 max-[1295px]:w-[620px] max-[1214px]:flex-col">
-      <div className="m-[30px] gap-5">
-        <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[27px]">
-          <b>{title}</b>
-        </h1>
-        <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[10px]">
-          {description}
-        </p>
-        <button className="p-[20px] px-5 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent m-[10px] cursor-pointer hover:bg-[#7ce00b] hover:text-[white] transition-all duration-300">
-          Մանրամասն
-        </button>
-      </div>
-      <div>
-        <img
-          className={`w-[290px] h-[310px] overflow-hidden mt-[50px] transition-transform duration-500 ease-in-out hover:scale-110 object-cover ${imgClassCustom}`}
-          src={imgSrc}
-          alt={imgAlt}
-        />
-      </div>
-    </div>
-  );
-};
+import { useGetDB } from "../hooks/useGetDB";
 
 function ForHomeMain() {
+  const { data: unityData } = useGetDB("unityData");
+  const { data: unityTypesData } = useGetDB("unityTypesData");
+
   return (
     <>
       <div className="main">
@@ -56,266 +36,69 @@ function ForHomeMain() {
             </div>
           </div>
         </div>
-        <div className="flex justify-around flex-wrap px-4 gap-4 max-[1290px]:justify-evenly w-[1350px]">
-          <div className="w-[313px] transition-all text-[18px] duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1298px]:w-[380px]">
-            <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
-              <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
-                Unity 8000
-              </h1>
-            </div>
-            <div className="mt-[20px] flex gap-[10px] m-[10px]">
-              <i className="icon fa-solid fa-wifi text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Super Wi-Fi սարք
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[10px]">
-              <i className="icon fa-regular fa-house text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                200 Մբ/վ <span className="text-gray-500">տան ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[10px]">
-              <i className="icon fa-solid fa-globe text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                20 ԳԲ <span className="text-gray-500">ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[10px]">
-              <i className="icon fa-solid fa-phone text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                1000 <span className="text-gray-500">րոպե</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[10px]">
-              <i className="icon fa-solid fa-sim-card text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                2 <span className="text-gray-500">Super Sim</span>
-              </p>
-            </div>
-            <div className="mt-[148px]">
-              <div className="flex justify-between p-[10px]">
-                <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-2xl">
-                  8 000 ֏
-                </h1>
-                <p className="text-gray-500">
-                  <b>Ավելին</b>
-                </p>
-              </div>
-              <div className="flex justify-center mt-4">
-                <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21] max-[1298px]:w-[370px]">
-                  <b>Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
-          <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1298px]:w-[370px]">
-            <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
-              <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
-                Unity 10900
-              </h1>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-wifi text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Super Wi-Fi սարք
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-regular fa-house text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                300 Մբ/վ <span className="text-gray-500">տան ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <img
-                className="w-[30px] h-[30px] position:relative; left-[100px]"
-                src="public/uplay.png"
-                alt=""
-              />
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                200+
-                <span className="text-gray-500">
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#7ce00b]">Uplay հարթակում</span>
-                </span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-tv text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Անվճար <span className="text-gray-500">Smart TV box</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className=" icon fa-solid fa-globe text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Անսահմանափակ <span className="text-gray-500">ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-phone text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                2000 <span className="text-gray-500">րոպե</span>
-              </p>
-            </div>
-            <div className="mt-[90px]">
-              <div className="flex justify-between p-[10px]">
-                <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-2xl">
-                  10 900 ֏
-                </h1>
-                <p className="text-gray-500">
-                  <b>Ավելին</b>
-                </p>
-              </div>
-              <div className="flex justify-center mt-4">
-                <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21] max-[1298px]:w-[370px]">
-                  <b>Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
-          <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1298px]:w-[370px] max-[1200px]:hidden">
-            <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
-              <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
-                Unity 12500
-              </h1>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-wifi text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Super Wi-Fi սարք
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-regular fa-house text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                400 Մբ/վ <span className="text-gray-500">տան ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <img
-                className="icon w-[30px] h-[30px]"
-                src="public/uplay.png"
-                alt=""
-              />
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                200+
-                <span className="text-gray-500">
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#7ce00b]">Uplay հարթակում</span>
-                </span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-ticket text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Անվճար{" "}
-                <span className="text-gray-500">
-                  Premium WiFi Plus սարք, Smart TV box
-                </span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-globe text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Անսահմանափակ <span className="text-gray-500">ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-phone text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                3000 <span className="text-gray-500">րոպե</span>
-              </p>
-            </div>
-            <div className="mt-[70px]">
-              <div className="flex justify-between p-[10px]">
-                <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-2xl">
-                  12 500 ֏
-                </h1>
-                <p className="text-gray-500">
-                  <b>Ավելին</b>
-                </p>
-              </div>
-              <div className="flex justify-center mt-4">
-                <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21] max-[1298px]:w-[370px]">
-                  <b>Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
+        <div className="flex justify-around flex-wrap items-stretch px-4 gap-6 max-w-[1400px] mx-auto">
+          {unityData &&
+            unityData.map((plan) => (
+              <div
+                key={plan.id}
+                className="w-[313px] max-[1298px]:w-[370px] 
+                     flex flex-col justify-between
+                     bg-white rounded-[20px] p-[10px]
+                     transition-all duration-300
+                     hover:shadow-[0px_0px_10px_rgba(0,0,0,0.3)]"
+              >
+                <div>
+                  <div className="w-full h-[65px] bg-[#7ce00b] rounded-t-[20px] flex items-center">
+                    <h1 className="pl-[20px] text-[white] text-[18px] font-bold">
+                      {plan.name}
+                    </h1>
+                  </div>
+                  <div className="mt-4">
+                    {plan.features.map((feature, index) => (
+                      <div
+                        key={index}
+                        className="flex gap-[10px] m-[12px] items-start"
+                      >
+                        {feature.icon === "image" ? (
+                          <img
+                            src={feature.image}
+                            alt=""
+                            className="w-[22px] h-[22px] mt-[2px]"
+                          />
+                        ) : (
+                          <i
+                            className={`fa-solid ${feature.icon} text-[#7ce00b] mt-[2px]`}
+                          />
+                        )}
+                        <p className="text-[14px] leading-snug">
+                          {feature.text}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
 
-          <div className="w-[313px] transition-all duration-300 rounded-[20px] p-[10px] hover:shadow-[0px_0px_10px_0px_rgba(0,0,0,0.3)] max-[1298px]:hidden">
-            <div className="w-full h-[65px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-[white] text-[13px] bg-[#7ce00b] rounded-t-[20px]">
-              <h1 className="p-5 text-[white] pt-[20px] pl-[20px]">
-                Unity 16000
-              </h1>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-wifi text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Super Wi-Fi սարք
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-regular fa-house text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                600 Մբ/վ <span className="text-gray-500">տան ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <img
-                className="w-[30px] h-[30px]"
-                src="public/uplay.png"
-                alt=""
-              />
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                200+
-                <span className="text-gray-500">
-                  հեռուստաալիք՝ <br />
-                  <span className="text-[#7ce00b]">Uplay հարթակում</span>
-                </span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-ticket text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Անվճար{" "}
-                <span className="text-gray-500">
-                  Fast Sport փաթեթ, Armflix <br />
-                  ֆիլմադարան, Premium WiFi Plus <br />
-                  սարք, 2 Smart TV box
-                </span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-globe text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                Անսահմանափակ <span className="text-gray-500">ինտերնետ</span>
-              </p>
-            </div>
-            <div className="flex gap-[10px] m-[15px]">
-              <i className="icon fa-solid fa-phone text-[#7ce00b]"></i>
-              <p className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif]">
-                6000 <span className="text-gray-500">րոպե</span>
-              </p>
-            </div>
-            <div className="-mt-[0px]">
-              <div className="flex justify-between p-[10px]">
-                <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] text-2xl">
-                  16 000 ֏
-                </h1>
-                <p className="text-gray-500">
-                  <b>Ավելին</b>
-                </p>
+                <div className="mt-[100px]">
+                  <div className="flex justify-between items-center px-[10px]">
+                    <h2 className="text-2xl font-bold">{plan.price}</h2>
+                    <span className="text-gray-500 font-semibold cursor-pointer">
+                      Ավելին
+                    </span>
+                  </div>
+
+                  <div className="flex justify-center mt-4">
+                    <button
+                      className="w-[271px] max-[1298px]:w-full h-[56px]
+                                 rounded-[15px] bg-[#7ce00b] text-[white]
+                                 transition-all duration-300
+                                 hover:bg-[#98ff21] font-semibold"
+                    >
+                      Միանալ
+                    </button>
+                  </div>
+                </div>
               </div>
-              <div className="flex justify-center mt-4">
-                <button className="w-[271px] h-[56px] rounded-[15px] border-none bg-[#7ce00b] text-[white] cursor-pointer transition-all duration-300 text-[17px] hover:bg-[#98ff21]">
-                  <b>Միանալ</b>
-                </button>
-              </div>
-            </div>
-          </div>
+            ))}
         </div>
 
         <div className="ml-[50px] mt-[100px] border-l-[7px] border-[#7ce00b] pl-4">
@@ -334,73 +117,46 @@ function ForHomeMain() {
           </p>
         </div>
         <div className="flex flex-wrap gap-[1px] justify-center mt-[100px] px-4 max-[1290px]:gap-[30px] w-[1350px]">
-          <OfferCard
-            title={
-              <>
-                Unity ամանորյա <br /> առաջարկ
-              </>
-            }
-            description={
-              <>
-                Ամանորյա տոներին ընդառաջ, 08․12․2025 - 31․ <br /> 01․2026
-                ժամանակահատվածում Unity <br /> սակագնային պլանին 12 ամսով <br />{" "}
-                բաժանորդագրվողները կարող են զեղչված <br /> արժեքով ձեռք
-                բերելսմարթֆոն և <br /> հեռուստացույց։
-              </>
-            }
-            imgSrc="public/new-year-unity.png"
-            imgAlt="New Year Offer"
-            imgClassCustom="max-[1214px]:ml-[350px]"
-          />
+          {unityTypesData &&
+            unityTypesData.map((offer) => (
+              <div
+                key={offer.id}
+                className="flex border bg-[white] border-black w-[647px] min-h-[400px] rounded-[20px] mb-4 
+                 max-[1295px]:w-[620px] 
+                 max-[1214px]:flex-col max-[1214px]:w-[400px] max-[1214px]:h-auto 
+                 overflow-hidden relative"
+              >
+                <div className="flex-1 m-[30px] flex flex-col justify-between z-10">
+                  <div>
+                    <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial_Narrow,sans-serif] text-[27px] leading-tight mb-4">
+                      <b>{offer.title}</b>
+                    </h1>
+                    <p className="text-gray-500 text-[17px] font-['Franklin_Gothic_Medium',Arial_Narrow,Arial_Narrow,sans-serif] leading-relaxed">
+                      {offer.description}
+                    </p>
+                  </div>
 
-          <OfferCard
-            title={
-              <>
-                Հատուկ առաջարկ <br /> մարզերի համար
-              </>
-            }
-            description={
-              <>
-                Մինչև 31/12/2025 Գորիս, Գավառ, Իջևան, Սևան, <br /> Արտաշատ, Նոր
-                Հաճն, Բյուրեղավան, <br /> Աշտարակ քաղաքների և Ջրվեժ գյուղի{" "}
-                <br /> բաժանորդները, բաժանորդագրվելով Unity <br /> մարզային
-                փաթեթներին 12 ամսով, կօգտվեն <br /> փաթեթից 3 ամիս անվճար։
-              </>
-            }
-            imgSrc="public/unityPack.png"
-            imgAlt="Region Offer"
-            imgClassCustom="max-[1214px]:ml-[320px]"
-          />
+                  <button className="w-fit mt-6 p-[15px] px-8 rounded-[15px] border-[3px] border-[#7ce00b] bg-transparent cursor-pointer hover:bg-[#7ce00b] hover:text-white transition-all duration-300 font-bold">
+                    Մանրամասն
+                  </button>
+                </div>
 
-          <OfferCard
-            title="Unity ընկեր"
-            description={
-              <>
-                Unity-ի փաթեթի բաժանո՞րդ ես: Հրավիրիր <br /> ընկերներիդ,
-                ընտանիքիդ անդամներին կամ <br /> գործընկերներիդ, և ձեզնից
-                յուրաքանչյուրը <br /> կստանա 10 000 դրամ իր Unity հաշվին։
-              </>
-            }
-            imgSrc="public/hand2.png"
-            imgAlt="Unity Friend"
-            imgClassCustom="max-[1214px]:ml-[327px]"
-          />
-
-          <OfferCard
-            title="Premium Wi-Fi+"
-            description={
-              <>
-                Եթե արդեն օգտվում եք Ucom-ի ֆիքսված <br /> ինտերնետ
-                ծառայությունից և ցանկանում եք <br /> տան բոլոր անկյուններում
-                ունենալ Wi-Fi-ի <br /> ավելի մեծ թողունակություն և
-                հասանելիության, <br /> ապա ակտիվացրեք նոր Premium Wi-Fi+ <br />{" "}
-                ծառայությունը:
-              </>
-            }
-            imgSrc="public/smart-uplay.png"
-            imgAlt="Premium Wi-Fi"
-            imgClassCustom="max-[1214px]:ml-[350px]"
-          />
+                <div
+                  className="relative w-[280px] shrink-0 
+                      max-[1214px]:w-full max-[1214px]:flex max-[1214px]:justify-center max-[1214px]:mt-4"
+                >
+                  <img
+                    className={`
+            absolute bottom-0 right-0 w-[300px] h-auto object-contain transition-transform duration-500 hover:scale-105
+            max-[1214px]:static max-[1214px]:w-[250px] max-[1214px]:h-[250px]
+            ${offer.imgClassCustom}
+          `}
+                    src={offer.imgSrc}
+                    alt={offer.imgAlt}
+                  />
+                </div>
+              </div>
+            ))}
         </div>
         <div className="flex justify-between mt-[100px] px-4 items-center flex-wrap gap-8 max-[1295px]:w-[1350px]">
           <div>
