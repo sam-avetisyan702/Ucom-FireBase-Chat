@@ -1,7 +1,6 @@
 import React from "react";
 import { useEffect, useState } from "react";
-import { ref, onValue } from "firebase/database";
-import { db } from "../firebaseConfig";
+import { useGetDB } from "../hooks/useGetDB";
 
 function HomeMain() {
   const [phone, setPhone] = useState("");
@@ -14,34 +13,9 @@ function HomeMain() {
       setPhoneError("");
     }
   };
-  const adImgData = [
-    { id: 1, img: "/iphone17.webp", alt: "iPhone 17", class: "active-card" },
-    { id: 2, img: "/honor.webp", alt: "Honor Phone", class: "active-card" },
-    {
-      id: 3,
-      img: "/applewatch.webp",
-      alt: "Apple Watch",
-      class: "active-card",
-    },
-    { id: 4, img: "/star.webp", alt: "Star Card", class: "active-card" },
-  ];
-  const [products, setProducts] = useState([]);
 
-  useEffect(() => {
-    const productsRef = ref(db, "adImages");
+  const { data: adImgData, loading, error } = useGetDB("adImgData");
 
-    onValue(productsRef, (snapshot) => {
-      const data = snapshot.val();
-
-      if (data) {
-        const firstKey = Object.keys(data)[0];
-        const arr = data[firstKey];
-        setProducts(arr);
-      } else {
-        setProducts([]);
-      }
-    });
-  }, []);
   return (
     <>
       <div className="main">
@@ -59,7 +33,7 @@ function HomeMain() {
         <div className="flex flex-col justify-center max-w-[1350px]">
           <div className="flex justify-evenly mt-[50px]">
             <div className="flex flex-wrap justify-center gap-8 mt-12">
-              {products.map((item, index) => (
+              {adImgData.map((item, index) => (
                 <div key={index} className="text-center rounded-[20px]">
                   <img
                     src={item.img}
