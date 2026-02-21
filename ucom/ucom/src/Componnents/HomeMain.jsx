@@ -1,26 +1,9 @@
 import React from "react";
-import { useState } from "react";
-
-const AdImageCard = ({ img, altText, extraClass }) => {
-  return (
-    <div className={`cardImg ${extraClass || ""}`}>
-      <img
-        src={img}
-        alt={altText}
-        className="w-[320px] h-[451px] rounded-[20px] shadow-md max-[1341px]:w-[300px] h-[421px]"
-      />
-    </div>
-  );
-};
+import { useEffect, useState } from "react";
+import { ref, onValue } from "firebase/database";
+import { db } from "../firebaseConfig";
 
 function HomeMain() {
-  const adImgData = [
-    { img: "/iphone17.webp" },
-    { img: "/honor.webp" },
-    { img: "/applewatch.webp" },
-    { img: "/star.webp" },
-  ];
-
   const [phone, setPhone] = useState("");
   const [phoneError, setPhoneError] = useState("");
   const handlePhoneChange = (e) => {
@@ -31,6 +14,34 @@ function HomeMain() {
       setPhoneError("");
     }
   };
+  const adImgData = [
+    { id: 1, img: "/iphone17.webp", alt: "iPhone 17", class: "active-card" },
+    { id: 2, img: "/honor.webp", alt: "Honor Phone", class: "active-card" },
+    {
+      id: 3,
+      img: "/applewatch.webp",
+      alt: "Apple Watch",
+      class: "active-card",
+    },
+    { id: 4, img: "/star.webp", alt: "Star Card", class: "active-card" },
+  ];
+  const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    const productsRef = ref(db, "adImages");
+
+    onValue(productsRef, (snapshot) => {
+      const data = snapshot.val();
+
+      if (data) {
+        const firstKey = Object.keys(data)[0];
+        const arr = data[firstKey];
+        setProducts(arr);
+      } else {
+        setProducts([]);
+      }
+    });
+  }, []);
   return (
     <>
       <div className="main">
@@ -45,22 +56,22 @@ function HomeMain() {
             </div>
           </div>
         </div>
-        <div className="flex flex-col justify-center w-[1350px]">
+        <div className="flex flex-col justify-center max-w-[1350px]">
           <div className="flex justify-evenly mt-[50px]">
-            <div className="flex justify-evenly mt-[50px]">
-              {adImgData.map((imgs) => (
-                <AdImageCard
-                  key={imgs.id}
-                  img={imgs.img}
-                  altText={imgs.alt}
-                  extraClass={imgs.class}
-                />
+            <div className="flex flex-wrap justify-center gap-8 mt-12">
+              {products.map((item, index) => (
+                <div key={index} className="text-center rounded-[20px]">
+                  <img
+                    src={item.img}
+                    className="w-[300px] h-[400px] object-contain mx-auto rounded-[20px]"
+                  />
+                </div>
               ))}
             </div>
           </div>
         </div>
         <div className="flex justify-center w-[1340px]">
-          <div className="flex justify-evenly mt-[280px] max-[1246px]:ml-[30px]">
+          <div className="flex justify-evenly mt-[100px] max-[1246px]:ml-[30px]">
             <div className="w-[331px] rounded-[20px] transition-all duration-300 p-[10px] hover:shadow-[0px_0px_20px_0px_rgba(0,0,0,0.5)] max-[1263px]:hidden">
               <h2 className="h-[30px] text-[white] font-['Franklin_Gothic_Medium','Arial_Narrow',Arial,sans-serif] bg-[#6dbd11] rounded-t-[20px] rounded-b-none color-white p-[30px] flex items-center text-[white]">
                 Level Up+ 3000
@@ -420,7 +431,9 @@ function HomeMain() {
                   onChange={handlePhoneChange}
                 />
                 {phoneError && (
-                  <p className="text-red-500 text-[12px] mt-2 ml-4">{phoneError}</p>
+                  <p className="text-red-500 text-[12px] mt-2 ml-4">
+                    {phoneError}
+                  </p>
                 )}
                 <div className="border border-[#7ce00b] flex justify-center w-[170px] p-[10px] rounded-[10px] items-center gap-2 cursor-pointer">
                   <i className="fa-solid fa-wallet"></i>
@@ -563,5 +576,4 @@ function HomeMain() {
     </>
   );
 }
-
 export default HomeMain;
