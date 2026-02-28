@@ -37,9 +37,9 @@ function GlobalHeader() {
           <div className="flex gap-5 mt-2.5 text-gray-500"> 
             <div className="flex gap-2.5 items-center m-[15px]">
               <i className="fa-solid fa-phone"></i>
-              <p className={`${isDarkPage ? "text-[white]" : "text-black"}`}>
+              <Link to="/chat" className={`${isDarkPage ? "text-[white]" : "text-black"} no-underline text-[13px] text-[black]`}>
                 444 | 011 444 444
-              </p>
+              </Link>
             </div>
             <div className="flex gap-2.5 items-center">
               <i className="fa-solid fa-question border border-gray-500 rounded-[100%] text-[12px] w-[30px] h-[30px] flex items-center p-[10px] justify-center p-0.5 text-[10px]"></i>

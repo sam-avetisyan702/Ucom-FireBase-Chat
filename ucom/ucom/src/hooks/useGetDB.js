@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { ref, onValue } from "firebase/database";
-import { db } from "../firebaseConfig";
+import { rtdb } from "../firebaseConfig";
 
 export function useGetDB(dbName) {
   const [data, setData] = useState([]);
@@ -8,13 +8,15 @@ export function useGetDB(dbName) {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    const dbRef = ref(db, dbName);
+    const dbRef = ref(rtdb, dbName);
 
     const unsubscribe = onValue(
       dbRef,
       (snapshot) => {
         if (snapshot.exists()) {
-          const values = Object.values(snapshot.val());
+          const val = snapshot.val();
+          const values =
+            val && typeof val === "object" ? Object.values(val) : [val];
           setData(values);
         } else {
           setData([]);
@@ -24,7 +26,7 @@ export function useGetDB(dbName) {
       (err) => {
         setError(err);
         setLoading(false);
-      }
+      },
     );
 
     return () => unsubscribe();

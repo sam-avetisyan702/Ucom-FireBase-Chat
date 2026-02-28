@@ -32,7 +32,12 @@ function GlobalDarkHeader() {
           <div className="flex gap-5 mt-2.5 text-gray-500">
             <div className="flex gap-2.5 items-center m-[15px]">
               <i className="fa-solid fa-phone"></i>
-              <p className="text-[white]">444 | 011 444 444</p>
+              <Link
+                to="/chat"
+                className={`no-underline text-[13px] text-[white]`}
+              >
+                444 | 011 444 444
+              </Link>
             </div>
             <div className="flex gap-2.5 items-center">
               <i className="fa-solid fa-question border border-gray-500 rounded-[100%] text-[12px] w-[30px] h-[30px] flex items-center p-[10px] justify-center p-0.5 text-[10px]"></i>
@@ -119,11 +124,15 @@ function GlobalDarkHeader() {
             <i className="fa-solid fa-magnifying-glass mt-[10px] text-xl text-gray-500 cursor-pointer max-[1179px]:text-[25px]"></i>
             <div className="flex m-[15px] items-center gap-1.5 mt-1 cursor-pointer">
               <i className="fa-solid fa-cart-shopping max-[1179px]:text-[25px] max-[574px]:text-[20px]"></i>
-              <p className="text-[13px] max-[1179px]:text-[25px] max-[574px]:w-[100px]">Առցանց խանութ</p>
+              <p className="text-[13px] max-[1179px]:text-[25px] max-[574px]:w-[100px]">
+                Առցանց խանութ
+              </p>
             </div>
             <div className="flex items-center p-[10px] bg-[#7ce00b]/20 p-1.5 rounded-[10px] transition-all duration-300 cursor-pointer border-2 border-transparent hover:bg-[#7ce00b]/50 hover:border-[#84f305]">
               <i className="fa-solid fa-wallet max-[1179px]:text-[25px]"></i>
-              <p className="text-[13px] max-[1179px]:text-[17px] max-[574px]:hidden">Վճարել</p>
+              <p className="text-[13px] max-[1179px]:text-[17px] max-[574px]:hidden">
+                Վճարել
+              </p>
             </div>
             <i className="fa-solid fa-bars hidden max-[1179px]:block text-[25px]"></i>
           </div>

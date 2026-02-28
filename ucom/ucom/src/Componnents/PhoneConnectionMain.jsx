@@ -137,7 +137,7 @@ function PhoneConnectionMain() {
                   backgroundSize: "50%",
                 }}
               >
-                <div className="m-[30px] flex flex-col gap-5">
+                <div className="m-[30px] flex flex-col gap-5 w-[647px]">
                   <h1 className="font-['Franklin_Gothic_Medium',Arial_Narrow,Arial,sans-serif] m-[10px] text-[25px] leading-tight">
                     <b>{card.title}</b>
                   </h1>
